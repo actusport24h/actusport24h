@@ -1,0 +1,2412 @@
+{
+ "id": "esp.copa_del_rey",
+ "name": "Coupe du Roi",
+ "short": "Copa",
+ "standings": false,
+ "secondary": true,
+ "matches": [
+  {
+   "id": "401936411",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-01T18:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+5'",
+   "home": {
+    "id": "9449",
+    "name": "Antequera CF",
+    "short": "Antequera CF",
+    "abbr": "ANT",
+    "logo": null,
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "1538",
+    "name": "Levante",
+    "short": "Levante",
+    "abbr": "LEV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Estadio El Maulí",
+   "scorers": [
+    {
+     "min": "49'",
+     "kind": "goal",
+     "team": "9449",
+     "s": "h",
+     "player": "Adrià Gené",
+     "short": "A. Gené",
+     "pid": "264150",
+     "label": "Adrià Gené 49'"
+    },
+    {
+     "min": "72'",
+     "kind": "goal",
+     "team": "9449",
+     "s": "h",
+     "player": "Destiny Ilahude",
+     "short": "D. Ilahude",
+     "pid": "375404",
+     "label": "Destiny Ilahude 72'"
+    }
+   ]
+  },
+  {
+   "id": "401936401",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-01T18:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+5'",
+   "home": {
+    "id": "131470",
+    "name": "Reus FC Reddis",
+    "short": "Reus FCR",
+    "abbr": "REUS",
+    "logo": null,
+    "score": "3",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "87",
+    "name": "Racing Santander",
+    "short": "Racing",
+    "abbr": "RAC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Camp Nou Municipal",
+   "scorers": [
+    {
+     "min": "23'",
+     "kind": "goal",
+     "team": "131470",
+     "s": "h",
+     "player": "Ricardo Vaz",
+     "short": "R. Vaz",
+     "pid": "124413",
+     "label": "Ricardo Vaz 23'"
+    },
+    {
+     "min": "28'",
+     "kind": "pen",
+     "team": "131470",
+     "s": "h",
+     "player": "Ricardo Vaz",
+     "short": "R. Vaz",
+     "pid": "124413",
+     "label": "Ricardo Vaz (sp) 28'"
+    },
+    {
+     "min": "55'",
+     "kind": "goal",
+     "team": "131470",
+     "s": "h",
+     "player": "Andy Alarcón",
+     "short": "A. Alarcón",
+     "pid": "412849",
+     "label": "Andy Alarcón 55'"
+    },
+    {
+     "min": "78'",
+     "kind": "goal",
+     "team": "87",
+     "s": "a",
+     "player": "André Almeida",
+     "short": "A. Almeida",
+     "pid": "286604",
+     "label": "André Almeida 78'"
+    }
+   ]
+  },
+  {
+   "id": "401936417",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-01T18:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+7'",
+   "home": {
+    "id": "5413",
+    "name": "Huesca",
+    "short": "Huesca",
+    "abbr": "HUE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5413.png",
+    "score": "2",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "9812",
+    "name": "Girona",
+    "short": "Girona",
+    "abbr": "GIR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
+    "score": "3",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Estadio El Alcoraz",
+   "scorers": [
+    {
+     "min": "26'",
+     "kind": "goal",
+     "team": "9812",
+     "s": "a",
+     "player": "Yáser Asprilla",
+     "short": "Y. Asprilla",
+     "pid": "311056",
+     "label": "Yáser Asprilla 26'"
+    },
+    {
+     "min": "28'",
+     "kind": "goal",
+     "team": "5413",
+     "s": "h",
+     "player": "Mohamed Djetei",
+     "short": "M. Djetei",
+     "pid": "232556",
+     "label": "Mohamed Djetei 28'"
+    },
+    {
+     "min": "41'",
+     "kind": "goal",
+     "team": "9812",
+     "s": "a",
+     "player": "Donny van de Beek",
+     "short": "D. van de Beek",
+     "pid": "215717",
+     "label": "Donny van de Beek 41'"
+    },
+    {
+     "min": "57'",
+     "kind": "goal",
+     "team": "5413",
+     "s": "h",
+     "player": "Diego Collado",
+     "short": "D. Collado",
+     "pid": "343632",
+     "label": "Diego Collado 57'"
+    },
+    {
+     "min": "90'+4'",
+     "kind": "goal",
+     "team": "9812",
+     "s": "a",
+     "player": "Oleksandr Pishchur",
+     "short": "O. Pishchur",
+     "pid": "406305",
+     "label": "Oleksandr Pishchur 90'+4'"
+    }
+   ]
+  },
+  {
+   "id": "401936424",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-01T19:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+6'",
+   "home": {
+    "id": "2737",
+    "name": "Albacete",
+    "short": "Albacete",
+    "abbr": "ALB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "98",
+    "name": "Las Palmas",
+    "short": "Las Palmas",
+    "abbr": "LPA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/98.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Carlos Belmonte",
+   "scorers": [
+    {
+     "min": "23'",
+     "kind": "goal",
+     "team": "2737",
+     "s": "h",
+     "player": "Agustín Albarracín",
+     "short": "A. Albarracín",
+     "pid": "381354",
+     "label": "Agustín Albarracín 23'"
+    },
+    {
+     "min": "44'",
+     "kind": "goal",
+     "team": "2737",
+     "s": "h",
+     "player": "Álex Rubio",
+     "short": "Á. Rubio",
+     "pid": "375419",
+     "label": "Álex Rubio 44'"
+    },
+    {
+     "min": "84'",
+     "kind": "goal",
+     "team": "98",
+     "s": "a",
+     "player": "Sergio Ruiz",
+     "short": "S. Ruiz",
+     "pid": "184759",
+     "label": "Sergio Ruiz 84'"
+    }
+   ]
+  },
+  {
+   "id": "401936422",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-01T19:00Z",
+   "state": "post",
+   "status": "STATUS_FINAL_AET",
+   "detail": "AET",
+   "clock": "120'+3'",
+   "home": {
+    "id": "5463",
+    "name": "Ponferradina",
+    "short": "Ponferradina",
+    "abbr": "PON",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5463.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "20179",
+    "name": "FC Andorra",
+    "short": "FC Andorra",
+    "abbr": "AND",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "venue": "El Toralín",
+   "scorers": [
+    {
+     "min": "92'",
+     "kind": "goal",
+     "team": "20179",
+     "s": "a",
+     "player": "Moró Sidibe",
+     "short": "M. Sidibe",
+     "pid": "331382",
+     "label": "Moró Sidibe 92'"
+    },
+    {
+     "min": "99'",
+     "kind": "goal",
+     "team": "20179",
+     "s": "a",
+     "player": "Julian Rijkhoff",
+     "short": "J. Rijkhoff",
+     "pid": "344667",
+     "label": "Julian Rijkhoff 99'"
+    },
+    {
+     "min": "113'",
+     "kind": "goal",
+     "team": "5463",
+     "s": "h",
+     "player": "David Andújar",
+     "short": "D. Andújar",
+     "pid": "264219",
+     "label": "David Andújar 113'"
+    }
+   ]
+  },
+  {
+   "id": "401936406",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-01T20:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "22430",
+    "name": "CD Extremadura",
+    "short": "Extremadura",
+    "abbr": "EXT",
+    "logo": null,
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "244",
+    "name": "Real Betis",
+    "short": "Betis",
+    "abbr": "BET",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+    "score": "3",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Francisco de la Hera",
+   "scorers": [
+    {
+     "min": "14'",
+     "kind": "goal",
+     "team": "244",
+     "s": "a",
+     "player": "Rodrigo Riquelme",
+     "short": "R. Riquelme",
+     "pid": "70224",
+     "label": "Rodrigo Riquelme 14'"
+    },
+    {
+     "min": "22'",
+     "kind": "goal",
+     "team": "22430",
+     "s": "h",
+     "player": "Jorge Giovanni Zarfino",
+     "short": "J. Zarfino",
+     "pid": "224099",
+     "label": "Jorge Giovanni Zarfino 22'"
+    },
+    {
+     "min": "78'",
+     "kind": "goal",
+     "team": "244",
+     "s": "a",
+     "player": "Junior Firpo",
+     "short": "J. Firpo",
+     "pid": "269655",
+     "label": "Junior Firpo 78'"
+    },
+    {
+     "min": "87'",
+     "kind": "goal",
+     "team": "244",
+     "s": "a",
+     "player": "Nelson Deossa",
+     "short": "N. Deossa",
+     "pid": "322908",
+     "label": "Nelson Deossa 87'"
+    }
+   ]
+  },
+  {
+   "id": "401936400",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-01T20:00Z",
+   "state": "post",
+   "status": "STATUS_FINAL_PEN",
+   "detail": "FT-Pens",
+   "clock": "120'",
+   "home": {
+    "id": "21290",
+    "name": "CE Europa",
+    "short": "Europa",
+    "abbr": "CEE",
+    "logo": null,
+    "score": "4",
+    "winner": true,
+    "so": 4
+   },
+   "away": {
+    "id": "101",
+    "name": "Rayo Vallecano",
+    "short": "Rayo",
+    "abbr": "RAY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+    "score": "4",
+    "winner": false,
+    "so": 3
+   },
+   "venue": "Camp Municipal de Futbol Nou Sardenya",
+   "scorers": [
+    {
+     "min": "20'",
+     "kind": "goal",
+     "team": "101",
+     "s": "a",
+     "player": "Randy Nteka",
+     "short": "R. Nteka",
+     "pid": "276847",
+     "label": "Randy Nteka 20'"
+    },
+    {
+     "min": "32'",
+     "kind": "goal",
+     "team": "101",
+     "s": "a",
+     "player": "Alexandre Alemão",
+     "short": "Alexandre Alemão",
+     "pid": "313024",
+     "label": "Alexandre Alemão 32'"
+    },
+    {
+     "min": "34'",
+     "kind": "goal",
+     "team": "21290",
+     "s": "h",
+     "player": "Teto",
+     "short": "Teto",
+     "pid": "332257",
+     "label": "Teto 34'"
+    },
+    {
+     "min": "57'",
+     "kind": "goal",
+     "team": "101",
+     "s": "a",
+     "player": "Mujaid Sadick",
+     "short": "M. Sadick",
+     "pid": "265996",
+     "label": "Mujaid Sadick 57'"
+    },
+    {
+     "min": "60'",
+     "kind": "goal",
+     "team": "21290",
+     "s": "h",
+     "player": "Khalid Noureddine",
+     "short": "K. Noureddine",
+     "pid": "353692",
+     "label": "Khalid Noureddine 60'"
+    },
+    {
+     "min": "77'",
+     "kind": "goal",
+     "team": "21290",
+     "s": "h",
+     "player": "Khalid Noureddine",
+     "short": "K. Noureddine",
+     "pid": "353692",
+     "label": "Khalid Noureddine 77'"
+    },
+    {
+     "min": "88'",
+     "kind": "goal",
+     "team": "21290",
+     "s": "h",
+     "player": "Khalid Noureddine",
+     "short": "K. Noureddine",
+     "pid": "353692",
+     "label": "Khalid Noureddine 88'"
+    },
+    {
+     "min": "90'+1'",
+     "kind": "goal",
+     "team": "101",
+     "s": "a",
+     "player": "Marash Kumbulla",
+     "short": "M. Kumbulla",
+     "pid": "261403",
+     "label": "Marash Kumbulla 90'+1'"
+    }
+   ]
+  },
+  {
+   "id": "401936408",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-01T20:00Z",
+   "state": "post",
+   "status": "STATUS_FINAL_AET",
+   "detail": "AET",
+   "clock": "120'+2'",
+   "home": {
+    "id": "5419",
+    "name": "FC Cartagena",
+    "short": "FC Cartagena",
+    "abbr": "CAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png",
+    "score": "4",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "3751",
+    "name": "Elche",
+    "short": "Elche",
+    "abbr": "ELC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+    "score": "3",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Estadio Cartagonova",
+   "scorers": [
+    {
+     "min": "9'",
+     "kind": "goal",
+     "team": "3751",
+     "s": "a",
+     "player": "José Antonio Morente",
+     "short": "J. Morente",
+     "pid": "259916",
+     "label": "José Antonio Morente 9'"
+    },
+    {
+     "min": "35'",
+     "kind": "pen",
+     "team": "3751",
+     "s": "a",
+     "player": "Ezequiel Ponce",
+     "short": "E. Ponce",
+     "pid": "194553",
+     "label": "Ezequiel Ponce (sp) 35'"
+    },
+    {
+     "min": "40'",
+     "kind": "goal",
+     "team": "3751",
+     "s": "a",
+     "player": "Grady Diangana",
+     "short": "G. Diangana",
+     "pid": "242739",
+     "label": "Grady Diangana 40'"
+    },
+    {
+     "min": "42'",
+     "kind": "goal",
+     "team": "5419",
+     "s": "h",
+     "player": "Marcelo dos Santos",
+     "short": "Marcelo dos Santos",
+     "pid": "321191",
+     "label": "Marcelo dos Santos 42'"
+    },
+    {
+     "min": "79'",
+     "kind": "pen",
+     "team": "5419",
+     "s": "h",
+     "player": "Ibán",
+     "short": "Ibán",
+     "pid": "395605",
+     "label": "Ibán (sp) 79'"
+    },
+    {
+     "min": "90'+6'",
+     "kind": "goal",
+     "team": "5419",
+     "s": "h",
+     "player": "Imanol Baz",
+     "short": "I. Baz",
+     "pid": "347436",
+     "label": "Imanol Baz 90'+6'"
+    },
+    {
+     "min": "108'",
+     "kind": "pen",
+     "team": "5419",
+     "s": "h",
+     "player": "Ibán",
+     "short": "Ibán",
+     "pid": "395605",
+     "label": "Ibán (sp) 108'"
+    }
+   ]
+  },
+  {
+   "id": "401936397",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-01T20:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "17570",
+    "name": "Gimnástica Torrelavega",
+    "short": "Gim. Torrelavega",
+    "abbr": "TOR",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "96",
+    "name": "Alavés",
+    "short": "Alavés",
+    "abbr": "ALA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "venue": "El Malecon",
+   "scorers": [
+    {
+     "min": "35'",
+     "kind": "goal",
+     "team": "96",
+     "s": "a",
+     "player": "Denis Suárez",
+     "short": "D. Suárez",
+     "pid": "163068",
+     "label": "Denis Suárez 35'"
+    },
+    {
+     "min": "66'",
+     "kind": "goal",
+     "team": "96",
+     "s": "a",
+     "player": "Lucas Boyé",
+     "short": "L. Boyé",
+     "pid": "207236",
+     "label": "Lucas Boyé 66'"
+    }
+   ]
+  },
+  {
+   "id": "401936399",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-01T20:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+6'",
+   "home": {
+    "id": "100",
+    "name": "Numancia",
+    "short": "Numancia",
+    "abbr": "NUM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/100.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "93",
+    "name": "Athletic Club",
+    "short": "Athletic",
+    "abbr": "ATH",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Los Pajaritos",
+   "scorers": [
+    {
+     "min": "41'",
+     "kind": "goal",
+     "team": "93",
+     "s": "a",
+     "player": "Nico Serrano",
+     "short": "N. Serrano",
+     "pid": "323971",
+     "label": "Nico Serrano 41'"
+    },
+    {
+     "min": "81'",
+     "kind": "goal",
+     "team": "93",
+     "s": "a",
+     "player": "Mikel Jauregizar",
+     "short": "M. Jauregizar",
+     "pid": "377792",
+     "label": "Mikel Jauregizar 81'"
+    }
+   ]
+  },
+  {
+   "id": "401936412",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-02T17:30Z",
+   "state": "post",
+   "status": "STATUS_FINAL_AET",
+   "detail": "AET",
+   "clock": "120'+4'",
+   "home": {
+    "id": "5404",
+    "name": "Ceuta",
+    "short": "Ceuta",
+    "abbr": "CEU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5404.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "3842",
+    "name": "Cádiz",
+    "short": "Cádiz",
+    "abbr": "CAD",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3842.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Estadio Alfonso Murube",
+   "scorers": [
+    {
+     "min": "20'",
+     "kind": "goal",
+     "team": "5404",
+     "s": "h",
+     "player": "Omar Sadik",
+     "short": "O. Sadik",
+     "pid": "376041",
+     "label": "Omar Sadik 20'"
+    },
+    {
+     "min": "76'",
+     "kind": "goal",
+     "team": "3842",
+     "s": "a",
+     "player": "Urko Izeta",
+     "short": "U. Izeta",
+     "pid": "354205",
+     "label": "Urko Izeta 76'"
+    },
+    {
+     "min": "119'",
+     "kind": "goal",
+     "team": "3842",
+     "s": "a",
+     "player": "Vladyslav Kopotun",
+     "short": "V. Kopotun",
+     "pid": "394420",
+     "label": "Vladyslav Kopotun 119'"
+    }
+   ]
+  },
+  {
+   "id": "401936415",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-02T18:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "5464",
+    "name": "Portugalete",
+    "short": "Portugalete",
+    "abbr": "POR",
+    "logo": null,
+    "score": "2",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "90",
+    "name": "Deportivo",
+    "short": "Deportivo",
+    "abbr": "DEP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+    "score": "3",
+    "winner": true,
+    "so": null
+   },
+   "venue": "La Florida",
+   "scorers": [
+    {
+     "min": "2'",
+     "kind": "goal",
+     "team": "90",
+     "s": "a",
+     "player": "Riki Rodríguez",
+     "short": "R. Rodríguez",
+     "pid": "279609",
+     "label": "Riki Rodríguez 2'"
+    },
+    {
+     "min": "3'",
+     "kind": "goal",
+     "team": "5464",
+     "s": "h",
+     "player": "Aimar Barrera",
+     "short": "A. Barrera",
+     "pid": "411967",
+     "label": "Aimar Barrera 3'"
+    },
+    {
+     "min": "14'",
+     "kind": "og",
+     "team": "5464",
+     "s": "h",
+     "player": "Lucas Noubi",
+     "short": "L. Noubi",
+     "pid": "321112",
+     "label": "Lucas Noubi (csc) 14'"
+    },
+    {
+     "min": "36'",
+     "kind": "goal",
+     "team": "90",
+     "s": "a",
+     "player": "Angeliño",
+     "short": "Angeliño",
+     "pid": "214319",
+     "label": "Angeliño 36'"
+    },
+    {
+     "min": "45'+7'",
+     "kind": "pen",
+     "team": "90",
+     "s": "a",
+     "player": "Zakaria Eddahchouri",
+     "short": "Z. Eddahchouri",
+     "pid": "286769",
+     "label": "Zakaria Eddahchouri (sp) 45'+7'"
+    }
+   ]
+  },
+  {
+   "id": "401936423",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-02T18:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "5424",
+    "name": "Sant Andreu",
+    "short": "Sant Andreu",
+    "abbr": "AND",
+    "logo": null,
+    "score": "3",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "3752",
+    "name": "Eibar",
+    "short": "Eibar",
+    "abbr": "EIB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3752.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Narcís Sala",
+   "scorers": [
+    {
+     "min": "35'",
+     "kind": "goal",
+     "team": "5424",
+     "s": "h",
+     "player": "Pablo Agudín",
+     "short": "P. Agudín",
+     "pid": "414050",
+     "label": "Pablo Agudín 35'"
+    },
+    {
+     "min": "45'+1'",
+     "kind": "goal",
+     "team": "5424",
+     "s": "h",
+     "player": "Carles Garrido",
+     "short": "C. Garrido",
+     "pid": "384040",
+     "label": "Carles Garrido 45'+1'"
+    },
+    {
+     "min": "84'",
+     "kind": "goal",
+     "team": "5424",
+     "s": "h",
+     "player": "Alexis García",
+     "short": "A. García",
+     "pid": "412021",
+     "label": "Alexis García 84'"
+    }
+   ]
+  },
+  {
+   "id": "401936425",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-02T19:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+3'",
+   "home": {
+    "id": "6832",
+    "name": "Almería",
+    "short": "Almería",
+    "abbr": "ALM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6832.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "3747",
+    "name": "Granada",
+    "short": "Granada",
+    "abbr": "GRA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Power Horse Stadium",
+   "scorers": [
+    {
+     "min": "22'",
+     "kind": "goal",
+     "team": "3747",
+     "s": "a",
+     "player": "José Arnaiz",
+     "short": "J. Arnaiz",
+     "pid": "229522",
+     "label": "José Arnaiz 22'"
+    },
+    {
+     "min": "27'",
+     "kind": "goal",
+     "team": "3747",
+     "s": "a",
+     "player": "José Arnaiz",
+     "short": "J. Arnaiz",
+     "pid": "229522",
+     "label": "José Arnaiz 27'"
+    }
+   ]
+  },
+  {
+   "id": "401936402",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-02T19:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+6'",
+   "home": {
+    "id": "11487",
+    "name": "CD Sabadell",
+    "short": "CD Sabadell",
+    "abbr": "CDS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11487.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "3788",
+    "name": "Sporting Gijón",
+    "short": "Gijón",
+    "abbr": "RSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
+    "score": "3",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Estadi Municipal de la Nova Creu Alta",
+   "scorers": [
+    {
+     "min": "18'",
+     "kind": "goal",
+     "team": "3788",
+     "s": "a",
+     "player": "Emanuel Gularte",
+     "short": "E. Gularte",
+     "pid": "217524",
+     "label": "Emanuel Gularte 18'"
+    },
+    {
+     "min": "70'",
+     "kind": "goal",
+     "team": "3788",
+     "s": "a",
+     "player": "Juan Otero",
+     "short": "J. Otero",
+     "pid": "206554",
+     "label": "Juan Otero 70'"
+    },
+    {
+     "min": "90'+4'",
+     "kind": "goal",
+     "team": "3788",
+     "s": "a",
+     "player": "Nikita Iosifov",
+     "short": "N. Iosifov",
+     "pid": "304369",
+     "label": "Nikita Iosifov 90'+4'"
+    }
+   ]
+  },
+  {
+   "id": "401936405",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-02T19:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+1'",
+   "home": {
+    "id": "10629",
+    "name": "Cultural Leonesa",
+    "short": "Leonesa",
+    "abbr": "CLE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10629.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "4438",
+    "name": "Castellón",
+    "short": "Castellón",
+    "abbr": "CAS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png",
+    "score": "4",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Estadio Reino de León",
+   "scorers": [
+    {
+     "min": "41'",
+     "kind": "goal",
+     "team": "4438",
+     "s": "a",
+     "player": "Matías Orozco",
+     "short": "M. Orozco",
+     "pid": "405713",
+     "label": "Matías Orozco 41'"
+    },
+    {
+     "min": "49'",
+     "kind": "goal",
+     "team": "4438",
+     "s": "a",
+     "player": "Varo",
+     "short": "Varo",
+     "pid": "311793",
+     "label": "Varo 49'"
+    },
+    {
+     "min": "57'",
+     "kind": "goal",
+     "team": "4438",
+     "s": "a",
+     "player": "Óscar Albiol Giner",
+     "short": "Ó. Albiol Giner",
+     "pid": "3125585",
+     "label": "Óscar Albiol Giner 57'"
+    },
+    {
+     "min": "69'",
+     "kind": "og",
+     "team": "4438",
+     "s": "a",
+     "player": "Róber",
+     "short": "Róber",
+     "pid": "231341",
+     "label": "Róber (csc) 69'"
+    }
+   ]
+  },
+  {
+   "id": "401936433",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-02T19:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+5'",
+   "home": {
+    "id": "7320",
+    "name": "Eldense",
+    "short": "Eldense",
+    "abbr": "ELD",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7320.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "245",
+    "name": "Tenerife",
+    "short": "Tenerife",
+    "abbr": "TEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Estadio Municipal Nuevo Pepico Amat",
+   "scorers": [
+    {
+     "min": "33'",
+     "kind": "pen",
+     "team": "245",
+     "s": "a",
+     "player": "Marc Mateu",
+     "short": "M. Mateu",
+     "pid": "130137",
+     "label": "Marc Mateu (sp) 33'"
+    },
+    {
+     "min": "50'",
+     "kind": "goal",
+     "team": "245",
+     "s": "a",
+     "player": "Noel López",
+     "short": "N. López",
+     "pid": "331987",
+     "label": "Noel López 50'"
+    },
+    {
+     "min": "90'+4'",
+     "kind": "goal",
+     "team": "7320",
+     "s": "h",
+     "player": "Aingeru Olabarrieta",
+     "short": "A. Olabarrieta",
+     "pid": "377833",
+     "label": "Aingeru Olabarrieta 90'+4'"
+    }
+   ]
+  },
+  {
+   "id": "401936403",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-02T19:00Z",
+   "state": "post",
+   "status": "STATUS_FINAL_AET",
+   "detail": "AET",
+   "clock": "120'+2'",
+   "home": {
+    "id": "4515",
+    "name": "Mirandés",
+    "short": "Mirandés",
+    "abbr": "MIR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4515.png",
+    "score": "5",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "17534",
+    "name": "Leganés",
+    "short": "Leganés",
+    "abbr": "LEG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17534.png",
+    "score": "4",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Estadio Municipal de Anduva",
+   "scorers": [
+    {
+     "min": "4'",
+     "kind": "goal",
+     "team": "17534",
+     "s": "a",
+     "player": "Naim García",
+     "short": "N. García",
+     "pid": "325005",
+     "label": "Naim García 4'"
+    },
+    {
+     "min": "23'",
+     "kind": "goal",
+     "team": "17534",
+     "s": "a",
+     "player": "Ismaël Gharbi",
+     "short": "I. Gharbi",
+     "pid": "317473",
+     "label": "Ismaël Gharbi 23'"
+    },
+    {
+     "min": "28'",
+     "kind": "goal",
+     "team": "17534",
+     "s": "a",
+     "player": "Álvaro Tejero",
+     "short": "Á. Tejero",
+     "pid": "231405",
+     "label": "Álvaro Tejero 28'"
+    },
+    {
+     "min": "36'",
+     "kind": "goal",
+     "team": "4515",
+     "s": "h",
+     "player": "Peru Rodríguez",
+     "short": "P. Rodríguez",
+     "pid": "325008",
+     "label": "Peru Rodríguez 36'"
+    },
+    {
+     "min": "46'",
+     "kind": "goal",
+     "team": "4515",
+     "s": "h",
+     "player": "David De La Iglesia Rey",
+     "short": "D. De La Iglesia Rey",
+     "pid": "3101286",
+     "label": "David De La Iglesia Rey 46'"
+    },
+    {
+     "min": "58'",
+     "kind": "goal",
+     "team": "4515",
+     "s": "h",
+     "player": "Iker Pedernales",
+     "short": "I. Pedernales",
+     "pid": "374637",
+     "label": "Iker Pedernales 58'"
+    },
+    {
+     "min": "64'",
+     "kind": "goal",
+     "team": "4515",
+     "s": "h",
+     "player": "Josué Dorrio",
+     "short": "J. Dorrio",
+     "pid": "251845",
+     "label": "Josué Dorrio 64'"
+    },
+    {
+     "min": "86'",
+     "kind": "goal",
+     "team": "17534",
+     "s": "a",
+     "player": "Álvaro Morata",
+     "short": "Á. Morata",
+     "pid": "154446",
+     "label": "Álvaro Morata 86'"
+    },
+    {
+     "min": "103'",
+     "kind": "goal",
+     "team": "4515",
+     "s": "h",
+     "player": "Marcos Gracia",
+     "short": "M. Gracia",
+     "pid": "409484",
+     "label": "Marcos Gracia 103'"
+    }
+   ]
+  },
+  {
+   "id": "401936404",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-02T19:00Z",
+   "state": "post",
+   "status": "STATUS_FINAL_AET",
+   "detail": "AET",
+   "clock": "120'+1'",
+   "home": {
+    "id": "17565",
+    "name": "Zamora CF",
+    "short": "Zamora CF",
+    "abbr": "ZAM",
+    "logo": null,
+    "score": "1",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "95",
+    "name": "Real Valladolid",
+    "short": "Valladolid",
+    "abbr": "VLL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/95.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Estadio Ruta de la Plata",
+   "scorers": [
+    {
+     "min": "104'",
+     "kind": "goal",
+     "team": "17565",
+     "s": "h",
+     "player": "Juanje",
+     "short": "Juanje",
+     "pid": "375803",
+     "label": "Juanje 104'"
+    }
+   ]
+  },
+  {
+   "id": "401936416",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-02T20:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+12'",
+   "home": {
+    "id": "22080",
+    "name": "Arosa",
+    "short": "Arosa",
+    "abbr": "ARO",
+    "logo": null,
+    "score": "1",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "85",
+    "name": "Celta Vigo",
+    "short": "Celta Vigo",
+    "abbr": "CEL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Estadio de A Lomba",
+   "scorers": [
+    {
+     "min": "90'+4'",
+     "kind": "goal",
+     "team": "22080",
+     "s": "h",
+     "player": "Lucas Castro Vilas",
+     "short": "L. Castro Vilas",
+     "pid": "3119365",
+     "label": "Lucas Castro Vilas 90'+4'"
+    }
+   ]
+  },
+  {
+   "id": "401936421",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-02T20:00Z",
+   "state": "post",
+   "status": "STATUS_FINAL_PEN",
+   "detail": "FT-Pens",
+   "clock": "120'",
+   "home": {
+    "id": "9028",
+    "name": "Rayo Majadahonda",
+    "short": "Rayo Majadahonda",
+    "abbr": "MAJ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9028.png",
+    "score": "1",
+    "winner": true,
+    "so": 4
+   },
+   "away": {
+    "id": "84",
+    "name": "Mallorca",
+    "short": "Mallorca",
+    "abbr": "MLL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/84.png",
+    "score": "1",
+    "winner": false,
+    "so": 3
+   },
+   "venue": "Cerro del Espino",
+   "scorers": [
+    {
+     "min": "92'",
+     "kind": "goal",
+     "team": "84",
+     "s": "a",
+     "player": "Adam Buksa",
+     "short": "A. Buksa",
+     "pid": "257211",
+     "label": "Adam Buksa 92'"
+    },
+    {
+     "min": "117'",
+     "kind": "goal",
+     "team": "9028",
+     "s": "h",
+     "player": "Óscar Mesa",
+     "short": "Ó. Mesa",
+     "pid": "145336",
+     "label": "Óscar Mesa 117'"
+    }
+   ]
+  },
+  {
+   "id": "401936398",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-02T20:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+5'",
+   "home": {
+    "id": "6856",
+    "name": "Sestao",
+    "short": "Sestao",
+    "abbr": "SES",
+    "logo": null,
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "102",
+    "name": "Villarreal",
+    "short": "Villarreal",
+    "abbr": "VIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Las Llanas",
+   "scorers": [
+    {
+     "min": "29'",
+     "kind": "goal",
+     "team": "102",
+     "s": "a",
+     "player": "Ayoze Pérez",
+     "short": "A. Pérez",
+     "pid": "192133",
+     "label": "Ayoze Pérez 29'"
+    },
+    {
+     "min": "45'",
+     "kind": "goal",
+     "team": "102",
+     "s": "a",
+     "player": "Ayoze Pérez",
+     "short": "A. Pérez",
+     "pid": "192133",
+     "label": "Ayoze Pérez 45'"
+    },
+    {
+     "min": "89'",
+     "kind": "pen",
+     "team": "6856",
+     "s": "h",
+     "player": "Paulino Miguélez",
+     "short": "P. Miguélez",
+     "pid": "307912",
+     "label": "Paulino Miguélez (sp) 89'"
+    }
+   ]
+  },
+  {
+   "id": "401936409",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-03T18:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+1'",
+   "home": {
+    "id": "21717",
+    "name": "Atlético Paso",
+    "short": "Atl Paso",
+    "abbr": "PASO",
+    "logo": null,
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "243",
+    "name": "Sevilla",
+    "short": "Sevilla",
+    "abbr": "SEV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+    "score": "8",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Campo Municipal de El Paso",
+   "scorers": [
+    {
+     "min": "2'",
+     "kind": "goal",
+     "team": "243",
+     "s": "a",
+     "player": "Manu Bueno",
+     "short": "M. Bueno",
+     "pid": "356228",
+     "label": "Manu Bueno 2'"
+    },
+    {
+     "min": "12'",
+     "kind": "goal",
+     "team": "243",
+     "s": "a",
+     "player": "Isaac Romero",
+     "short": "I. Romero",
+     "pid": "365821",
+     "label": "Isaac Romero 12'"
+    },
+    {
+     "min": "23'",
+     "kind": "goal",
+     "team": "243",
+     "s": "a",
+     "player": "Robbie Ure",
+     "short": "R. Ure",
+     "pid": "322993",
+     "label": "Robbie Ure 23'"
+    },
+    {
+     "min": "34'",
+     "kind": "goal",
+     "team": "21717",
+     "s": "h",
+     "player": "Matías Pezzolesi",
+     "short": "M. Pezzolesi",
+     "pid": "5326290",
+     "label": "Matías Pezzolesi 34'"
+    },
+    {
+     "min": "56'",
+     "kind": "goal",
+     "team": "243",
+     "s": "a",
+     "player": "Chidera Ejuke",
+     "short": "C. Ejuke",
+     "pid": "254270",
+     "label": "Chidera Ejuke 56'"
+    },
+    {
+     "min": "64'",
+     "kind": "pen",
+     "team": "243",
+     "s": "a",
+     "player": "Peque",
+     "short": "Peque",
+     "pid": "347359",
+     "label": "Peque (sp) 64'"
+    },
+    {
+     "min": "69'",
+     "kind": "goal",
+     "team": "243",
+     "s": "a",
+     "player": "Robbie Ure",
+     "short": "R. Ure",
+     "pid": "322993",
+     "label": "Robbie Ure 69'"
+    },
+    {
+     "min": "86'",
+     "kind": "goal",
+     "team": "243",
+     "s": "a",
+     "player": "Robbie Ure",
+     "short": "R. Ure",
+     "pid": "322993",
+     "label": "Robbie Ure 86'"
+    },
+    {
+     "min": "90'",
+     "kind": "goal",
+     "team": "243",
+     "s": "a",
+     "player": "Tamiou Miguel Kpebane",
+     "short": "T. Kpebane",
+     "pid": "5334100",
+     "label": "Tamiou Miguel Kpebane 90'"
+    }
+   ]
+  },
+  {
+   "id": "401936420",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-03T18:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "22439",
+    "name": "Real Ávila",
+    "short": "Real Ávila",
+    "abbr": "AVI",
+    "logo": null,
+    "score": "1",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "2922",
+    "name": "Getafe",
+    "short": "Getafe",
+    "abbr": "GET",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Municipal Adolfo Suárez",
+   "scorers": [
+    {
+     "min": "53'",
+     "kind": "goal",
+     "team": "22439",
+     "s": "h",
+     "player": "Mouhamed Ndiaye Sarr",
+     "short": "M. Ndiaye Sarr",
+     "pid": "3138609",
+     "label": "Mouhamed Ndiaye Sarr 53'"
+    }
+   ]
+  },
+  {
+   "id": "401936418",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-03T20:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+1'",
+   "home": {
+    "id": "12587",
+    "name": "Amorebieta",
+    "short": "Amorebieta",
+    "abbr": "AMO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12587.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "97",
+    "name": "Osasuna",
+    "short": "Osasuna",
+    "abbr": "OSA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+    "score": "3",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Urritxe",
+   "scorers": [
+    {
+     "min": "32'",
+     "kind": "goal",
+     "team": "97",
+     "s": "a",
+     "player": "Romain Del Castillo",
+     "short": "R. Del Castillo",
+     "pid": "230896",
+     "label": "Romain Del Castillo 32'"
+    },
+    {
+     "min": "49'",
+     "kind": "goal",
+     "team": "97",
+     "s": "a",
+     "player": "Lucas Torró",
+     "short": "L. Torró",
+     "pid": "170154",
+     "label": "Lucas Torró 49'"
+    },
+    {
+     "min": "53'",
+     "kind": "goal",
+     "team": "97",
+     "s": "a",
+     "player": "Raúl García",
+     "short": "R. García",
+     "pid": "296163",
+     "label": "Raúl García 53'"
+    }
+   ]
+  },
+  {
+   "id": "401936407",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-03T20:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "20821",
+    "name": "Coria",
+    "short": "Coria",
+    "abbr": "COR",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "99",
+    "name": "Málaga",
+    "short": "Málaga",
+    "abbr": "MCF",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Estadio La Isla",
+   "scorers": [
+    {
+     "min": "48'",
+     "kind": "goal",
+     "team": "99",
+     "s": "a",
+     "player": "Juani",
+     "short": "Juani",
+     "pid": "3110513",
+     "label": "Juani 48'"
+    },
+    {
+     "min": "87'",
+     "kind": "goal",
+     "team": "99",
+     "s": "a",
+     "player": "Juani",
+     "short": "Juani",
+     "pid": "3110513",
+     "label": "Juani 87'"
+    }
+   ]
+  },
+  {
+   "id": "401936410",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-03T20:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "5401",
+    "name": "Real Jaen CF",
+    "short": "Real Jaen CF",
+    "abbr": "JAEN",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "94",
+    "name": "Valencia",
+    "short": "Valencia",
+    "abbr": "VAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Nuevo Estadio Municipal de La Victoria",
+   "scorers": [
+    {
+     "min": "47'",
+     "kind": "goal",
+     "team": "94",
+     "s": "a",
+     "player": "Harvey Elliott",
+     "short": "H. Elliott",
+     "pid": "280806",
+     "label": "Harvey Elliott 47'"
+    },
+    {
+     "min": "68'",
+     "kind": "og",
+     "team": "94",
+     "s": "a",
+     "player": "Jaume Pol",
+     "short": "Jaume Pol",
+     "pid": "323836",
+     "label": "Jaume Pol (csc) 68'"
+    }
+   ]
+  },
+  {
+   "id": "401936419",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-03T20:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'",
+   "home": {
+    "id": "91",
+    "name": "Real Zaragoza",
+    "short": "Real Zaragoza",
+    "abbr": "ZAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
+    "score": "5",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "12597",
+    "name": "Burgos",
+    "short": "Burgos",
+    "abbr": "BUR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12597.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Ibercaja Estadio",
+   "scorers": [
+    {
+     "min": "26'",
+     "kind": "goal",
+     "team": "91",
+     "s": "h",
+     "player": "Yussif Saidu",
+     "short": "Y. Saidu",
+     "pid": "401044",
+     "label": "Yussif Saidu 26'"
+    },
+    {
+     "min": "33'",
+     "kind": "goal",
+     "team": "91",
+     "s": "h",
+     "player": "Pau Sans",
+     "short": "P. Sans",
+     "pid": "359149",
+     "label": "Pau Sans 33'"
+    },
+    {
+     "min": "38'",
+     "kind": "goal",
+     "team": "91",
+     "s": "h",
+     "player": "Pau Sans",
+     "short": "P. Sans",
+     "pid": "359149",
+     "label": "Pau Sans 38'"
+    },
+    {
+     "min": "54'",
+     "kind": "goal",
+     "team": "91",
+     "s": "h",
+     "player": "Yussif Saidu",
+     "short": "Y. Saidu",
+     "pid": "401044",
+     "label": "Yussif Saidu 54'"
+    },
+    {
+     "min": "75'",
+     "kind": "goal",
+     "team": "91",
+     "s": "h",
+     "player": "Edu Espiau",
+     "short": "E. Espiau",
+     "pid": "277723",
+     "label": "Edu Espiau 75'"
+    }
+   ]
+  },
+  {
+   "id": "401938086",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-15T18:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "21290",
+    "name": "CE Europa",
+    "short": "Europa",
+    "abbr": "CEE",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "99",
+    "name": "Málaga",
+    "short": "Málaga",
+    "abbr": "MCF",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Camp Municipal de Futbol Nou Sardenya",
+   "scorers": []
+  },
+  {
+   "id": "401938071",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-15T18:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "17565",
+    "name": "Zamora CF",
+    "short": "Zamora CF",
+    "abbr": "ZAM",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "244",
+    "name": "Real Betis",
+    "short": "Betis",
+    "abbr": "BET",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Estadio Ruta de la Plata",
+   "scorers": []
+  },
+  {
+   "id": "401938087",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-15T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "9449",
+    "name": "Antequera CF",
+    "short": "Antequera CF",
+    "abbr": "ANT",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "102",
+    "name": "Villarreal",
+    "short": "Villarreal",
+    "abbr": "VIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Estadio El Maulí",
+   "scorers": []
+  },
+  {
+   "id": "401938072",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-15T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "5419",
+    "name": "FC Cartagena",
+    "short": "FC Cartagena",
+    "abbr": "CAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "243",
+    "name": "Sevilla",
+    "short": "Sevilla",
+    "abbr": "SEV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Estadio Cartagonova",
+   "scorers": []
+  },
+  {
+   "id": "401938080",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-15T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "91",
+    "name": "Real Zaragoza",
+    "short": "Real Zaragoza",
+    "abbr": "ZAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "83",
+    "name": "Barcelona",
+    "short": "Barcelona",
+    "abbr": "BAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Ibercaja Estadio",
+   "scorers": []
+  },
+  {
+   "id": "401938088",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-16T18:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "4438",
+    "name": "Castellón",
+    "short": "Castellón",
+    "abbr": "CAS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "2737",
+    "name": "Albacete",
+    "short": "Albacete",
+    "abbr": "ALB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Nou Estadi Castalia",
+   "scorers": []
+  },
+  {
+   "id": "401938085",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-16T18:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "9812",
+    "name": "Girona",
+    "short": "Girona",
+    "abbr": "GIR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "96",
+    "name": "Alavés",
+    "short": "Alavés",
+    "abbr": "ALA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Estadi Montilivi",
+   "scorers": []
+  },
+  {
+   "id": "401938082",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-16T18:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "131470",
+    "name": "Reus FC Reddis",
+    "short": "Reus FCR",
+    "abbr": "REUS",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "89",
+    "name": "Real Sociedad",
+    "short": "Real Sociedad",
+    "abbr": "RSO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Camp Nou Municipal",
+   "scorers": []
+  },
+  {
+   "id": "401938081",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-16T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "22080",
+    "name": "Arosa",
+    "short": "Arosa",
+    "abbr": "ARO",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "1068",
+    "name": "Atlético Madrid",
+    "short": "Atlético",
+    "abbr": "ATM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Estadio de A Lomba",
+   "scorers": []
+  },
+  {
+   "id": "401938073",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-16T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "TBD",
+   "clock": "0'",
+   "home": {
+    "id": "20179",
+    "name": "FC Andorra",
+    "short": "FC Andorra",
+    "abbr": "AND",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "245",
+    "name": "Tenerife",
+    "short": "Tenerife",
+    "abbr": "TEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Estadi de la FAF d'Encamp",
+   "scorers": []
+  },
+  {
+   "id": "401938084",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-16T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "4515",
+    "name": "Mirandés",
+    "short": "Mirandés",
+    "abbr": "MIR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4515.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "90",
+    "name": "Deportivo",
+    "short": "Deportivo",
+    "abbr": "DEP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Estadio Municipal de Anduva",
+   "scorers": []
+  },
+  {
+   "id": "401938067",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-16T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "9028",
+    "name": "Rayo Majadahonda",
+    "short": "Rayo Majadahonda",
+    "abbr": "MAJ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9028.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "97",
+    "name": "Osasuna",
+    "short": "Osasuna",
+    "abbr": "OSA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Cerro del Espino",
+   "scorers": []
+  },
+  {
+   "id": "401938069",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-16T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "5424",
+    "name": "Sant Andreu",
+    "short": "Sant Andreu",
+    "abbr": "AND",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "94",
+    "name": "Valencia",
+    "short": "Valencia",
+    "abbr": "VAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Narcís Sala",
+   "scorers": []
+  },
+  {
+   "id": "401938068",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-17T18:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "3842",
+    "name": "Cádiz",
+    "short": "Cádiz",
+    "abbr": "CAD",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3842.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "3788",
+    "name": "Sporting Gijón",
+    "short": "Gijón",
+    "abbr": "RSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Nuevo Mirandilla",
+   "scorers": []
+  },
+  {
+   "id": "401938070",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-17T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "3747",
+    "name": "Granada",
+    "short": "Granada",
+    "abbr": "GRA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "93",
+    "name": "Athletic Club",
+    "short": "Athletic",
+    "abbr": "ATH",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Nuevo Estadio de Los Cármenes",
+   "scorers": []
+  },
+  {
+   "id": "401938083",
+   "comp": "esp.copa_del_rey",
+   "date": "2026-12-17T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "22439",
+    "name": "Real Ávila",
+    "short": "Real Ávila",
+    "abbr": "AVI",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "86",
+    "name": "Real Madrid",
+    "short": "Real Madrid",
+    "abbr": "RMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Municipal Adolfo Suárez",
+   "scorers": []
+  }
+ ],
+ "table": null
+}

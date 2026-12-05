@@ -1,0 +1,686 @@
+{
+ "id": "ger.dfb_pokal",
+ "name": "Coupe d'Allemagne",
+ "short": "DFB-Pokal",
+ "standings": false,
+ "secondary": true,
+ "matches": [
+  {
+   "id": "401932919",
+   "comp": "ger.dfb_pokal",
+   "date": "2026-12-01T17:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+7'",
+   "home": {
+    "id": "7884",
+    "name": "Holstein Kiel",
+    "short": "Holstein Kiel",
+    "abbr": "KSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7884.png",
+    "score": "5",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "122",
+    "name": "FC Cologne",
+    "short": "Cologne",
+    "abbr": "KOE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+    "score": "2",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Holstein-Stadion",
+   "scorers": [
+    {
+     "min": "7'",
+     "kind": "goal",
+     "team": "7884",
+     "s": "h",
+     "player": "Gyan De Regt",
+     "short": "G. De Regt",
+     "pid": "332656",
+     "label": "Gyan De Regt 7'"
+    },
+    {
+     "min": "9'",
+     "kind": "goal",
+     "team": "7884",
+     "s": "h",
+     "player": "Jonas Therkelsen",
+     "short": "J. Therkelsen",
+     "pid": "343805",
+     "label": "Jonas Therkelsen 9'"
+    },
+    {
+     "min": "17'",
+     "kind": "pen",
+     "team": "122",
+     "s": "a",
+     "player": "Said El Mala",
+     "short": "S. El Mala",
+     "pid": "380795",
+     "label": "Said El Mala (sp) 17'"
+    },
+    {
+     "min": "50'",
+     "kind": "goal",
+     "team": "122",
+     "s": "a",
+     "player": "Linton Maina",
+     "short": "L. Maina",
+     "pid": "231173",
+     "label": "Linton Maina 50'"
+    },
+    {
+     "min": "63'",
+     "kind": "goal",
+     "team": "7884",
+     "s": "h",
+     "player": "Gyan De Regt",
+     "short": "G. De Regt",
+     "pid": "332656",
+     "label": "Gyan De Regt 63'"
+    },
+    {
+     "min": "68'",
+     "kind": "goal",
+     "team": "7884",
+     "s": "h",
+     "player": "Gyan De Regt",
+     "short": "G. De Regt",
+     "pid": "332656",
+     "label": "Gyan De Regt 68'"
+    },
+    {
+     "min": "87'",
+     "kind": "pen",
+     "team": "7884",
+     "s": "h",
+     "player": "Phil Harres",
+     "short": "P. Harres",
+     "pid": "321202",
+     "label": "Phil Harres (sp) 87'"
+    }
+   ]
+  },
+  {
+   "id": "401932937",
+   "comp": "ger.dfb_pokal",
+   "date": "2026-12-01T17:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "134",
+    "name": "VfB Stuttgart",
+    "short": "Stuttgart",
+    "abbr": "VFB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "7017",
+    "name": "Dynamo Dresden",
+    "short": "D Dresden",
+    "abbr": "SGD",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7017.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "MHPArena",
+   "scorers": [
+    {
+     "min": "22'",
+     "kind": "goal",
+     "team": "134",
+     "s": "h",
+     "player": "Chris Führich",
+     "short": "C. Führich",
+     "pid": "268951",
+     "label": "Chris Führich 22'"
+    },
+    {
+     "min": "45'+2'",
+     "kind": "pen",
+     "team": "7017",
+     "s": "a",
+     "player": "Thomas Keller",
+     "short": "T. Keller",
+     "pid": "291737",
+     "label": "Thomas Keller (sp) 45'+2'"
+    },
+    {
+     "min": "53'",
+     "kind": "goal",
+     "team": "134",
+     "s": "h",
+     "player": "Bilal El Khannouss",
+     "short": "B. El Khannouss",
+     "pid": "336595",
+     "label": "Bilal El Khannouss 53'"
+    }
+   ]
+  },
+  {
+   "id": "401932935",
+   "comp": "ger.dfb_pokal",
+   "date": "2026-12-01T19:45Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+6'",
+   "home": {
+    "id": "132",
+    "name": "Bayern Munich",
+    "short": "Bayern",
+    "abbr": "MUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+    "score": "6",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "129",
+    "name": "Hertha Berlin",
+    "short": "Hertha",
+    "abbr": "BSC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/129.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Allianz Arena",
+   "scorers": [
+    {
+     "min": "2'",
+     "kind": "goal",
+     "team": "132",
+     "s": "h",
+     "player": "Michael Olise",
+     "short": "M. Olise",
+     "pid": "286831",
+     "label": "Michael Olise 2'"
+    },
+    {
+     "min": "12'",
+     "kind": "goal",
+     "team": "132",
+     "s": "h",
+     "player": "Joshua Kimmich",
+     "short": "J. Kimmich",
+     "pid": "190161",
+     "label": "Joshua Kimmich 12'"
+    },
+    {
+     "min": "22'",
+     "kind": "goal",
+     "team": "132",
+     "s": "h",
+     "player": "Aleksandar Pavlovic",
+     "short": "A. Pavlovic",
+     "pid": "359370",
+     "label": "Aleksandar Pavlovic 22'"
+    },
+    {
+     "min": "45'",
+     "kind": "goal",
+     "team": "129",
+     "s": "a",
+     "player": "Kevin Sessa",
+     "short": "K. Sessa",
+     "pid": "271855",
+     "label": "Kevin Sessa 45'"
+    },
+    {
+     "min": "67'",
+     "kind": "goal",
+     "team": "132",
+     "s": "h",
+     "player": "Dayot Upamecano",
+     "short": "D. Upamecano",
+     "pid": "222793",
+     "label": "Dayot Upamecano 67'"
+    },
+    {
+     "min": "82'",
+     "kind": "goal",
+     "team": "132",
+     "s": "h",
+     "player": "Aleksandar Pavlovic",
+     "short": "A. Pavlovic",
+     "pid": "359370",
+     "label": "Aleksandar Pavlovic 82'"
+    },
+    {
+     "min": "90'+1'",
+     "kind": "goal",
+     "team": "132",
+     "s": "h",
+     "player": "Aleksandar Pavlovic",
+     "short": "A. Pavlovic",
+     "pid": "359370",
+     "label": "Aleksandar Pavlovic 90'+1'"
+    }
+   ]
+  },
+  {
+   "id": "401932915",
+   "comp": "ger.dfb_pokal",
+   "date": "2026-12-01T19:45Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+7'",
+   "home": {
+    "id": "268",
+    "name": "Borussia Mönchengladbach",
+    "short": "Gladbach",
+    "abbr": "BMG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "3812",
+    "name": "SV Darmstadt 98",
+    "short": "Darmstadt",
+    "abbr": "SVD",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3812.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "venue": "BORUSSIA-PARK",
+   "scorers": [
+    {
+     "min": "50'",
+     "kind": "goal",
+     "team": "3812",
+     "s": "a",
+     "player": "Milan Smit",
+     "short": "M. Smit",
+     "pid": "338861",
+     "label": "Milan Smit 50'"
+    },
+    {
+     "min": "59'",
+     "kind": "goal",
+     "team": "268",
+     "s": "h",
+     "player": "Kou Itakura",
+     "short": "K. Itakura",
+     "pid": "238033",
+     "label": "Kou Itakura 59'"
+    },
+    {
+     "min": "83'",
+     "kind": "goal",
+     "team": "3812",
+     "s": "a",
+     "player": "Fynn-Luca Lakenmacher",
+     "short": "F. Lakenmacher",
+     "pid": "306758",
+     "label": "Fynn-Luca Lakenmacher 83'"
+    }
+   ]
+  },
+  {
+   "id": "401932936",
+   "comp": "ger.dfb_pokal",
+   "date": "2026-12-02T17:00Z",
+   "state": "post",
+   "status": "STATUS_FINAL_AET",
+   "detail": "AET",
+   "clock": "120'+5'",
+   "home": {
+    "id": "131",
+    "name": "Bayer Leverkusen",
+    "short": "Leverkusen",
+    "abbr": "B04",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+    "score": "4",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "11420",
+    "name": "RB Leipzig",
+    "short": "RB Leipzig",
+    "abbr": "RBL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+    "score": "5",
+    "winner": true,
+    "so": null
+   },
+   "venue": "BayArena",
+   "scorers": [
+    {
+     "min": "17'",
+     "kind": "goal",
+     "team": "131",
+     "s": "h",
+     "player": "Patrik Schick",
+     "short": "P. Schick",
+     "pid": "212330",
+     "label": "Patrik Schick 17'"
+    },
+    {
+     "min": "36'",
+     "kind": "goal",
+     "team": "11420",
+     "s": "a",
+     "player": "Antonio Nusa",
+     "short": "A. Nusa",
+     "pid": "319368",
+     "label": "Antonio Nusa 36'"
+    },
+    {
+     "min": "38'",
+     "kind": "goal",
+     "team": "11420",
+     "s": "a",
+     "player": "Ezechiel Banzuzi",
+     "short": "E. Banzuzi",
+     "pid": "330233",
+     "label": "Ezechiel Banzuzi 38'"
+    },
+    {
+     "min": "53'",
+     "kind": "goal",
+     "team": "131",
+     "s": "h",
+     "player": "Jarell Quansah",
+     "short": "J. Quansah",
+     "pid": "298524",
+     "label": "Jarell Quansah 53'"
+    },
+    {
+     "min": "66'",
+     "kind": "goal",
+     "team": "131",
+     "s": "h",
+     "player": "Ibrahim Maza",
+     "short": "I. Maza",
+     "pid": "361212",
+     "label": "Ibrahim Maza 66'"
+    },
+    {
+     "min": "74'",
+     "kind": "goal",
+     "team": "11420",
+     "s": "a",
+     "player": "Rocco Reitz",
+     "short": "R. Reitz",
+     "pid": "307364",
+     "label": "Rocco Reitz 74'"
+    },
+    {
+     "min": "105'",
+     "kind": "goal",
+     "team": "11420",
+     "s": "a",
+     "player": "Benjamin Henrichs",
+     "short": "B. Henrichs",
+     "pid": "220711",
+     "label": "Benjamin Henrichs 105'"
+    },
+    {
+     "min": "113'",
+     "kind": "goal",
+     "team": "131",
+     "s": "h",
+     "player": "Christian Kofane",
+     "short": "C. Kofane",
+     "pid": "398709",
+     "label": "Christian Kofane 113'"
+    },
+    {
+     "min": "119'",
+     "kind": "goal",
+     "team": "11420",
+     "s": "a",
+     "player": "Christopher Nkunku",
+     "short": "C. Nkunku",
+     "pid": "222176",
+     "label": "Christopher Nkunku 119'"
+    }
+   ]
+  },
+  {
+   "id": "401932917",
+   "comp": "ger.dfb_pokal",
+   "date": "2026-12-02T17:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "130",
+    "name": "Kaiserslautern",
+    "short": "Kaiserslautern",
+    "abbr": "FCK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/130.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "126",
+    "name": "SC Freiburg",
+    "short": "Freiburg",
+    "abbr": "SCF",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Fritz-Walter Stadion",
+   "scorers": [
+    {
+     "min": "42'",
+     "kind": "goal",
+     "team": "126",
+     "s": "a",
+     "player": "Yuito Suzuki",
+     "short": "Y. Suzuki",
+     "pid": "303031",
+     "label": "Yuito Suzuki 42'"
+    },
+    {
+     "min": "54'",
+     "kind": "goal",
+     "team": "130",
+     "s": "h",
+     "player": "Ibrahim Kanate",
+     "short": "I. Kanate",
+     "pid": "372078",
+     "label": "Ibrahim Kanate 54'"
+    },
+    {
+     "min": "71'",
+     "kind": "goal",
+     "team": "126",
+     "s": "a",
+     "player": "Igor Matanovic",
+     "short": "I. Matanovic",
+     "pid": "310883",
+     "label": "Igor Matanovic 71'"
+    }
+   ]
+  },
+  {
+   "id": "401932916",
+   "comp": "ger.dfb_pokal",
+   "date": "2026-12-02T19:45Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+5'",
+   "home": {
+    "id": "125",
+    "name": "Eintracht Frankfurt",
+    "short": "Frankfurt",
+    "abbr": "SGE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+    "score": "5",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "124",
+    "name": "Borussia Dortmund",
+    "short": "Dortmund",
+    "abbr": "DOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+    "score": "2",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Deutsche Bank Park",
+   "scorers": [
+    {
+     "min": "15'",
+     "kind": "pen",
+     "team": "125",
+     "s": "h",
+     "player": "Jonathan Burkardt",
+     "short": "J. Burkardt",
+     "pid": "274887",
+     "label": "Jonathan Burkardt (sp) 15'"
+    },
+    {
+     "min": "52'",
+     "kind": "goal",
+     "team": "124",
+     "s": "a",
+     "player": "Fábio Silva",
+     "short": "F. Silva",
+     "pid": "291629",
+     "label": "Fábio Silva 52'"
+    },
+    {
+     "min": "67'",
+     "kind": "goal",
+     "team": "125",
+     "s": "h",
+     "player": "Younes Ebnoutalib",
+     "short": "Y. Ebnoutalib",
+     "pid": "359793",
+     "label": "Younes Ebnoutalib 67'"
+    },
+    {
+     "min": "81'",
+     "kind": "goal",
+     "team": "125",
+     "s": "h",
+     "player": "Younes Ebnoutalib",
+     "short": "Y. Ebnoutalib",
+     "pid": "359793",
+     "label": "Younes Ebnoutalib 81'"
+    },
+    {
+     "min": "86'",
+     "kind": "goal",
+     "team": "124",
+     "s": "a",
+     "player": "Felix Nmecha",
+     "short": "F. Nmecha",
+     "pid": "281122",
+     "label": "Felix Nmecha 86'"
+    },
+    {
+     "min": "90'+2'",
+     "kind": "goal",
+     "team": "125",
+     "s": "h",
+     "player": "Farès Chaïbi",
+     "short": "F. Chaïbi",
+     "pid": "337306",
+     "label": "Farès Chaïbi 90'+2'"
+    },
+    {
+     "min": "90'+4'",
+     "kind": "goal",
+     "team": "125",
+     "s": "h",
+     "player": "Younes Ebnoutalib",
+     "short": "Y. Ebnoutalib",
+     "pid": "359793",
+     "label": "Younes Ebnoutalib 90'+4'"
+    }
+   ]
+  },
+  {
+   "id": "401932918",
+   "comp": "ger.dfb_pokal",
+   "date": "2026-12-02T19:45Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+6'",
+   "home": {
+    "id": "121",
+    "name": "VfL Bochum",
+    "short": "Bochum",
+    "abbr": "BOC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/121.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "3841",
+    "name": "FC Augsburg",
+    "short": "Augsburg",
+    "abbr": "FCA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Vonovia Ruhrstadion",
+   "scorers": [
+    {
+     "min": "14'",
+     "kind": "goal",
+     "team": "121",
+     "s": "h",
+     "player": "Koji Miyoshi",
+     "short": "K. Miyoshi",
+     "pid": "195105",
+     "label": "Koji Miyoshi 14'"
+    },
+    {
+     "min": "54'",
+     "kind": "goal",
+     "team": "3841",
+     "s": "a",
+     "player": "Michael Gregoritsch",
+     "short": "M. Gregoritsch",
+     "pid": "146804",
+     "label": "Michael Gregoritsch 54'"
+    },
+    {
+     "min": "88'",
+     "kind": "pen",
+     "team": "3841",
+     "s": "a",
+     "player": "Fabian Rieder",
+     "short": "F. Rieder",
+     "pid": "308908",
+     "label": "Fabian Rieder (sp) 88'"
+    }
+   ]
+  }
+ ],
+ "table": null
+}
