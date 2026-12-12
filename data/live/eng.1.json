@@ -1,0 +1,2074 @@
+{
+ "id": "eng.1",
+ "name": "Premier League",
+ "short": "PL",
+ "standings": true,
+ "matches": [
+  {
+   "id": "401879222",
+   "comp": "eng.1",
+   "date": "2026-12-02T19:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+8'",
+   "home": {
+    "id": "363",
+    "name": "Chelsea",
+    "short": "Chelsea",
+    "abbr": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "384",
+    "name": "Crystal Palace",
+    "short": "C Palace",
+    "abbr": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stamford Bridge",
+   "scorers": [
+    {
+     "min": "49'",
+     "kind": "goal",
+     "team": "384",
+     "s": "a",
+     "player": "Jean-Philippe Mateta",
+     "short": "J. Mateta",
+     "pid": "241187",
+     "label": "Jean-Philippe Mateta 49'"
+    },
+    {
+     "min": "90'+4'",
+     "kind": "goal",
+     "team": "363",
+     "s": "h",
+     "player": "Levi Colwill",
+     "short": "L. Colwill",
+     "pid": "296410",
+     "label": "Levi Colwill 90'+4'"
+    },
+    {
+     "min": "90'+6'",
+     "kind": "goal",
+     "team": "363",
+     "s": "h",
+     "player": "Estêvão",
+     "short": "Estêvão",
+     "pid": "376481",
+     "label": "Estêvão 90'+6'"
+    }
+   ]
+  },
+  {
+   "id": "401879220",
+   "comp": "eng.1",
+   "date": "2026-12-02T19:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+6'",
+   "home": {
+    "id": "306",
+    "name": "Hull City",
+    "short": "Hull",
+    "abbr": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "393",
+    "name": "Nottingham Forest",
+    "short": "Nottm Forest",
+    "abbr": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "The MKM Stadium",
+   "scorers": [
+    {
+     "min": "43'",
+     "kind": "goal",
+     "team": "393",
+     "s": "a",
+     "player": "Ryan Yates",
+     "short": "R. Yates",
+     "pid": "241253",
+     "label": "Ryan Yates 43'"
+    },
+    {
+     "min": "45'+10'",
+     "kind": "pen",
+     "team": "306",
+     "s": "h",
+     "player": "Oliver McBurnie",
+     "short": "O. McBurnie",
+     "pid": "193010",
+     "label": "Oliver McBurnie (sp) 45'+10'"
+    }
+   ]
+  },
+  {
+   "id": "401879219",
+   "comp": "eng.1",
+   "date": "2026-12-02T19:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+9'",
+   "home": {
+    "id": "364",
+    "name": "Liverpool",
+    "short": "Liverpool",
+    "abbr": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "366",
+    "name": "Sunderland",
+    "short": "Sunderland",
+    "abbr": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Anfield",
+   "scorers": [
+    {
+     "min": "9'",
+     "kind": "goal",
+     "team": "364",
+     "s": "h",
+     "player": "Florian Wirtz",
+     "short": "F. Wirtz",
+     "pid": "303748",
+     "label": "Florian Wirtz 9'"
+    },
+    {
+     "min": "33'",
+     "kind": "goal",
+     "team": "366",
+     "s": "a",
+     "player": "Wilson Isidor",
+     "short": "W. Isidor",
+     "pid": "265915",
+     "label": "Wilson Isidor 33'"
+    },
+    {
+     "min": "90'+5'",
+     "kind": "goal",
+     "team": "364",
+     "s": "h",
+     "player": "Bradley Barcola",
+     "short": "B. Barcola",
+     "pid": "328238",
+     "label": "Bradley Barcola 90'+5'"
+    }
+   ]
+  },
+  {
+   "id": "401879218",
+   "comp": "eng.1",
+   "date": "2026-12-02T19:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "382",
+    "name": "Manchester City",
+    "short": "Man City",
+    "abbr": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "357",
+    "name": "Leeds United",
+    "short": "Leeds",
+    "abbr": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Etihad Stadium",
+   "scorers": [
+    {
+     "min": "28'",
+     "kind": "goal",
+     "team": "382",
+     "s": "h",
+     "player": "Enzo Fernández",
+     "short": "E. Fernández",
+     "pid": "285450",
+     "label": "Enzo Fernández 28'"
+    },
+    {
+     "min": "40'",
+     "kind": "goal",
+     "team": "382",
+     "s": "h",
+     "player": "Erling Haaland",
+     "short": "E. Haaland",
+     "pid": "253989",
+     "label": "Erling Haaland 40'"
+    }
+   ]
+  },
+  {
+   "id": "401879223",
+   "comp": "eng.1",
+   "date": "2026-12-02T20:15Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+3'",
+   "home": {
+    "id": "349",
+    "name": "AFC Bournemouth",
+    "short": "Bournemouth",
+    "abbr": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "331",
+    "name": "Brighton & Hove Albion",
+    "short": "Brighton",
+    "abbr": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Vitality Stadium",
+   "scorers": []
+  },
+  {
+   "id": "401878751",
+   "comp": "eng.1",
+   "date": "2026-12-02T20:15Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+6'",
+   "home": {
+    "id": "362",
+    "name": "Aston Villa",
+    "short": "Aston Villa",
+    "abbr": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "368",
+    "name": "Everton",
+    "short": "Everton",
+    "abbr": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Villa Park",
+   "scorers": [
+    {
+     "min": "7'",
+     "kind": "goal",
+     "team": "368",
+     "s": "a",
+     "player": "Jake O'Brien",
+     "short": "J. O'Brien",
+     "pid": "283586",
+     "label": "Jake O'Brien 7'"
+    },
+    {
+     "min": "60'",
+     "kind": "goal",
+     "team": "362",
+     "s": "h",
+     "player": "João Gomes",
+     "short": "J. Gomes",
+     "pid": "301524",
+     "label": "João Gomes 60'"
+    },
+    {
+     "min": "75'",
+     "kind": "goal",
+     "team": "362",
+     "s": "h",
+     "player": "Brian Madjo",
+     "short": "B. Madjo",
+     "pid": "401451",
+     "label": "Brian Madjo 75'"
+    }
+   ]
+  },
+  {
+   "id": "401878750",
+   "comp": "eng.1",
+   "date": "2026-12-02T20:15Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+5'",
+   "home": {
+    "id": "337",
+    "name": "Brentford",
+    "short": "Brentford",
+    "abbr": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "359",
+    "name": "Arsenal",
+    "short": "Arsenal",
+    "abbr": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Gtech Community Stadium",
+   "scorers": [
+    {
+     "min": "29'",
+     "kind": "goal",
+     "team": "359",
+     "s": "a",
+     "player": "Eberechi Eze",
+     "short": "E. Eze",
+     "pid": "251400",
+     "label": "Eberechi Eze 29'"
+    },
+    {
+     "min": "88'",
+     "kind": "goal",
+     "team": "337",
+     "s": "h",
+     "player": "Dango Ouattara",
+     "short": "D. Ouattara",
+     "pid": "315530",
+     "label": "Dango Ouattara 88'"
+    }
+   ]
+  },
+  {
+   "id": "401879217",
+   "comp": "eng.1",
+   "date": "2026-12-02T20:15Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+5'",
+   "home": {
+    "id": "361",
+    "name": "Newcastle United",
+    "short": "Newcastle",
+    "abbr": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "360",
+    "name": "Manchester United",
+    "short": "Man Utd",
+    "abbr": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "St. James' Park",
+   "scorers": [
+    {
+     "min": "30'",
+     "kind": "goal",
+     "team": "361",
+     "s": "h",
+     "player": "Harvey Barnes",
+     "short": "H. Barnes",
+     "pid": "243386",
+     "label": "Harvey Barnes 30'"
+    },
+    {
+     "min": "85'",
+     "kind": "goal",
+     "team": "361",
+     "s": "h",
+     "player": "Harvey Barnes",
+     "short": "H. Barnes",
+     "pid": "243386",
+     "label": "Harvey Barnes 85'"
+    },
+    {
+     "min": "88'",
+     "kind": "goal",
+     "team": "360",
+     "s": "a",
+     "player": "Luke Shaw",
+     "short": "L. Shaw",
+     "pid": "167127",
+     "label": "Luke Shaw 88'"
+    }
+   ]
+  },
+  {
+   "id": "401878749",
+   "comp": "eng.1",
+   "date": "2026-12-03T20:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "367",
+    "name": "Tottenham Hotspur",
+    "short": "Spurs",
+    "abbr": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "370",
+    "name": "Fulham",
+    "short": "Fulham",
+    "abbr": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Tottenham Hotspur Stadium",
+   "scorers": [
+    {
+     "min": "21'",
+     "kind": "goal",
+     "team": "370",
+     "s": "a",
+     "player": "Rodrigo Muniz",
+     "short": "R. Muniz",
+     "pid": "301525",
+     "label": "Rodrigo Muniz 21'"
+    },
+    {
+     "min": "60'",
+     "kind": "goal",
+     "team": "367",
+     "s": "h",
+     "player": "Lucas Bergvall",
+     "short": "L. Bergvall",
+     "pid": "356379",
+     "label": "Lucas Bergvall 60'"
+    }
+   ]
+  },
+  {
+   "id": "401879213",
+   "comp": "eng.1",
+   "date": "2026-12-05T12:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+6'",
+   "home": {
+    "id": "363",
+    "name": "Chelsea",
+    "short": "Chelsea",
+    "abbr": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+    "score": "3",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "364",
+    "name": "Liverpool",
+    "short": "Liverpool",
+    "abbr": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stamford Bridge",
+   "scorers": [
+    {
+     "min": "17'",
+     "kind": "goal",
+     "team": "363",
+     "s": "h",
+     "player": "Moisés Caicedo",
+     "short": "M. Caicedo",
+     "pid": "289877",
+     "label": "Moisés Caicedo 17'"
+    },
+    {
+     "min": "82'",
+     "kind": "goal",
+     "team": "363",
+     "s": "h",
+     "player": "Emmanuel Emegha",
+     "short": "E. Emegha",
+     "pid": "304871",
+     "label": "Emmanuel Emegha 82'"
+    },
+    {
+     "min": "87'",
+     "kind": "goal",
+     "team": "363",
+     "s": "h",
+     "player": "Estêvão",
+     "short": "Estêvão",
+     "pid": "376481",
+     "label": "Estêvão 87'"
+    }
+   ]
+  },
+  {
+   "id": "401879216",
+   "comp": "eng.1",
+   "date": "2026-12-05T15:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+7'",
+   "home": {
+    "id": "349",
+    "name": "AFC Bournemouth",
+    "short": "Bournemouth",
+    "abbr": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "306",
+    "name": "Hull City",
+    "short": "Hull",
+    "abbr": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Vitality Stadium",
+   "scorers": [
+    {
+     "min": "29'",
+     "kind": "goal",
+     "team": "306",
+     "s": "a",
+     "player": "Lucas Gourna-Douath",
+     "short": "L. Gourna-Douath",
+     "pid": "303338",
+     "label": "Lucas Gourna-Douath 29'"
+    },
+    {
+     "min": "67'",
+     "kind": "goal",
+     "team": "306",
+     "s": "a",
+     "player": "Mohamed Belloumi",
+     "short": "M. Belloumi",
+     "pid": "320417",
+     "label": "Mohamed Belloumi 67'"
+    }
+   ]
+  },
+  {
+   "id": "401879215",
+   "comp": "eng.1",
+   "date": "2026-12-05T15:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+7'",
+   "home": {
+    "id": "362",
+    "name": "Aston Villa",
+    "short": "Aston Villa",
+    "abbr": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "score": "3",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "384",
+    "name": "Crystal Palace",
+    "short": "C Palace",
+    "abbr": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "score": "3",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Villa Park",
+   "scorers": [
+    {
+     "min": "13'",
+     "kind": "goal",
+     "team": "384",
+     "s": "a",
+     "player": "Jean-Philippe Mateta",
+     "short": "J. Mateta",
+     "pid": "241187",
+     "label": "Jean-Philippe Mateta 13'"
+    },
+    {
+     "min": "35'",
+     "kind": "goal",
+     "team": "384",
+     "s": "a",
+     "player": "Yéremy Pino",
+     "short": "Y. Pino",
+     "pid": "297370",
+     "label": "Yéremy Pino 35'"
+    },
+    {
+     "min": "42'",
+     "kind": "goal",
+     "team": "384",
+     "s": "a",
+     "player": "Jean-Philippe Mateta",
+     "short": "J. Mateta",
+     "pid": "241187",
+     "label": "Jean-Philippe Mateta 42'"
+    },
+    {
+     "min": "79'",
+     "kind": "goal",
+     "team": "362",
+     "s": "h",
+     "player": "Alysson",
+     "short": "Alysson",
+     "pid": "382839",
+     "label": "Alysson 79'"
+    },
+    {
+     "min": "84'",
+     "kind": "goal",
+     "team": "362",
+     "s": "h",
+     "player": "Brian Madjo",
+     "short": "B. Madjo",
+     "pid": "401451",
+     "label": "Brian Madjo 84'"
+    },
+    {
+     "min": "90'+5'",
+     "kind": "goal",
+     "team": "362",
+     "s": "h",
+     "player": "Ibrahim Mbaye",
+     "short": "I. Mbaye",
+     "pid": "388522",
+     "label": "Ibrahim Mbaye 90'+5'"
+    }
+   ]
+  },
+  {
+   "id": "401879211",
+   "comp": "eng.1",
+   "date": "2026-12-05T15:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "357",
+    "name": "Leeds United",
+    "short": "Leeds",
+    "abbr": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "373",
+    "name": "Ipswich Town",
+    "short": "Ipswich",
+    "abbr": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Elland Road",
+   "scorers": [
+    {
+     "min": "4'",
+     "kind": "goal",
+     "team": "357",
+     "s": "h",
+     "player": "Dominic Calvert-Lewin",
+     "short": "D. Calvert-Lewin",
+     "pid": "197717",
+     "label": "Dominic Calvert-Lewin 4'"
+    },
+    {
+     "min": "68'",
+     "kind": "goal",
+     "team": "373",
+     "s": "a",
+     "player": "Florentino",
+     "short": "Florentino",
+     "pid": "256607",
+     "label": "Florentino 68'"
+    },
+    {
+     "min": "90'+1'",
+     "kind": "goal",
+     "team": "357",
+     "s": "h",
+     "player": "Dominic Calvert-Lewin",
+     "short": "D. Calvert-Lewin",
+     "pid": "197717",
+     "label": "Dominic Calvert-Lewin 90'+1'"
+    }
+   ]
+  },
+  {
+   "id": "401879210",
+   "comp": "eng.1",
+   "date": "2026-12-05T16:35Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+5'",
+   "home": {
+    "id": "360",
+    "name": "Manchester United",
+    "short": "Man Utd",
+    "abbr": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+    "score": "3",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "388",
+    "name": "Coventry City",
+    "short": "Coventry",
+    "abbr": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Old Trafford",
+   "scorers": [
+    {
+     "min": "8'",
+     "kind": "goal",
+     "team": "360",
+     "s": "h",
+     "player": "Matheus Cunha",
+     "short": "M. Cunha",
+     "pid": "259902",
+     "label": "Matheus Cunha 8'"
+    },
+    {
+     "min": "10'",
+     "kind": "goal",
+     "team": "360",
+     "s": "h",
+     "player": "Matheus Cunha",
+     "short": "M. Cunha",
+     "pid": "259902",
+     "label": "Matheus Cunha 10'"
+    },
+    {
+     "min": "30'",
+     "kind": "goal",
+     "team": "360",
+     "s": "h",
+     "player": "Bruno Fernandes",
+     "short": "B. Fernandes",
+     "pid": "124091",
+     "label": "Bruno Fernandes 30'"
+    },
+    {
+     "min": "53'",
+     "kind": "pen",
+     "team": "388",
+     "s": "a",
+     "player": "Jack Rudoni",
+     "short": "J. Rudoni",
+     "pid": "286967",
+     "label": "Jack Rudoni (sp) 53'"
+    }
+   ]
+  },
+  {
+   "id": "401878747",
+   "comp": "eng.1",
+   "date": "2026-12-05T17:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "393",
+    "name": "Nottingham Forest",
+    "short": "Nottm Forest",
+    "abbr": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "331",
+    "name": "Brighton & Hove Albion",
+    "short": "Brighton",
+    "abbr": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "The City Ground",
+   "scorers": []
+  },
+  {
+   "id": "401879214",
+   "comp": "eng.1",
+   "date": "2026-12-05T20:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+7'",
+   "home": {
+    "id": "337",
+    "name": "Brentford",
+    "short": "Brentford",
+    "abbr": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "382",
+    "name": "Manchester City",
+    "short": "Man City",
+    "abbr": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Gtech Community Stadium",
+   "scorers": [
+    {
+     "min": "45'",
+     "kind": "pen",
+     "team": "382",
+     "s": "a",
+     "player": "Erling Haaland",
+     "short": "E. Haaland",
+     "pid": "253989",
+     "label": "Erling Haaland (sp) 45'"
+    },
+    {
+     "min": "88'",
+     "kind": "goal",
+     "team": "337",
+     "s": "h",
+     "player": "Igor Thiago",
+     "short": "I. Thiago",
+     "pid": "301894",
+     "label": "Igor Thiago 88'"
+    }
+   ]
+  },
+  {
+   "id": "401879212",
+   "comp": "eng.1",
+   "date": "2026-12-06T14:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "368",
+    "name": "Everton",
+    "short": "Everton",
+    "abbr": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "score": "2",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "370",
+    "name": "Fulham",
+    "short": "Fulham",
+    "abbr": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "score": "2",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Hill Dickinson Stadium",
+   "scorers": [
+    {
+     "min": "19'",
+     "kind": "goal",
+     "team": "368",
+     "s": "h",
+     "player": "Thierno Barry",
+     "short": "T. Barry",
+     "pid": "301166",
+     "label": "Thierno Barry 19'"
+    },
+    {
+     "min": "22'",
+     "kind": "goal",
+     "team": "370",
+     "s": "a",
+     "player": "Hugo Larsson",
+     "short": "H. Larsson",
+     "pid": "336460",
+     "label": "Hugo Larsson 22'"
+    },
+    {
+     "min": "68'",
+     "kind": "goal",
+     "team": "368",
+     "s": "h",
+     "player": "Kiernan Dewsbury-Hall",
+     "short": "K. Dewsbury-Hall",
+     "pid": "252389",
+     "label": "Kiernan Dewsbury-Hall 68'"
+    },
+    {
+     "min": "82'",
+     "kind": "goal",
+     "team": "370",
+     "s": "a",
+     "player": "Kenny Tete",
+     "short": "K. Tete",
+     "pid": "190974",
+     "label": "Kenny Tete 82'"
+    }
+   ]
+  },
+  {
+   "id": "401878748",
+   "comp": "eng.1",
+   "date": "2026-12-06T14:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "361",
+    "name": "Newcastle United",
+    "short": "Newcastle",
+    "abbr": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "366",
+    "name": "Sunderland",
+    "short": "Sunderland",
+    "abbr": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+    "score": "1",
+    "winner": true,
+    "so": null
+   },
+   "venue": "St. James' Park",
+   "scorers": [
+    {
+     "min": "45'+5'",
+     "kind": "pen",
+     "team": "366",
+     "s": "a",
+     "player": "Trai Hume",
+     "short": "T. Hume",
+     "pid": "290207",
+     "label": "Trai Hume (sp) 45'+5'"
+    }
+   ]
+  },
+  {
+   "id": "401879209",
+   "comp": "eng.1",
+   "date": "2026-12-06T16:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "367",
+    "name": "Tottenham Hotspur",
+    "short": "Spurs",
+    "abbr": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "359",
+    "name": "Arsenal",
+    "short": "Arsenal",
+    "abbr": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Tottenham Hotspur Stadium",
+   "scorers": [
+    {
+     "min": "37'",
+     "kind": "goal",
+     "team": "367",
+     "s": "h",
+     "player": "Mohammed Kudus",
+     "short": "M. Kudus",
+     "pid": "266599",
+     "label": "Mohammed Kudus 37'"
+    },
+    {
+     "min": "74'",
+     "kind": "goal",
+     "team": "359",
+     "s": "a",
+     "player": "Gabriel Magalhães",
+     "short": "G. Magalhães",
+     "pid": "236322",
+     "label": "Gabriel Magalhães 74'"
+    }
+   ]
+  },
+  {
+   "id": "401879206",
+   "comp": "eng.1",
+   "date": "2026-12-12T15:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "370",
+    "name": "Fulham",
+    "short": "Fulham",
+    "abbr": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "337",
+    "name": "Brentford",
+    "short": "Brentford",
+    "abbr": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Craven Cottage",
+   "scorers": []
+  },
+  {
+   "id": "401878744",
+   "comp": "eng.1",
+   "date": "2026-12-12T15:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "373",
+    "name": "Ipswich Town",
+    "short": "Ipswich",
+    "abbr": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "361",
+    "name": "Newcastle United",
+    "short": "Newcastle",
+    "abbr": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Portman Road",
+   "scorers": []
+  },
+  {
+   "id": "401878743",
+   "comp": "eng.1",
+   "date": "2026-12-12T15:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "364",
+    "name": "Liverpool",
+    "short": "Liverpool",
+    "abbr": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "357",
+    "name": "Leeds United",
+    "short": "Leeds",
+    "abbr": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Anfield",
+   "scorers": []
+  },
+  {
+   "id": "401878742",
+   "comp": "eng.1",
+   "date": "2026-12-12T17:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "382",
+    "name": "Manchester City",
+    "short": "Man City",
+    "abbr": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "363",
+    "name": "Chelsea",
+    "short": "Chelsea",
+    "abbr": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Etihad Stadium",
+   "scorers": []
+  },
+  {
+   "id": "401878746",
+   "comp": "eng.1",
+   "date": "2026-12-13T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "359",
+    "name": "Arsenal",
+    "short": "Arsenal",
+    "abbr": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "349",
+    "name": "AFC Bournemouth",
+    "short": "Bournemouth",
+    "abbr": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Emirates Stadium",
+   "scorers": []
+  },
+  {
+   "id": "401878745",
+   "comp": "eng.1",
+   "date": "2026-12-13T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "331",
+    "name": "Brighton & Hove Albion",
+    "short": "Brighton",
+    "abbr": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "368",
+    "name": "Everton",
+    "short": "Everton",
+    "abbr": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "American Express Stadium",
+   "scorers": []
+  },
+  {
+   "id": "401878741",
+   "comp": "eng.1",
+   "date": "2026-12-13T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "366",
+    "name": "Sunderland",
+    "short": "Sunderland",
+    "abbr": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "393",
+    "name": "Nottingham Forest",
+    "short": "Nottm Forest",
+    "abbr": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stadium of Light",
+   "scorers": []
+  },
+  {
+   "id": "401879208",
+   "comp": "eng.1",
+   "date": "2026-12-13T16:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "388",
+    "name": "Coventry City",
+    "short": "Coventry",
+    "abbr": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "362",
+    "name": "Aston Villa",
+    "short": "Aston Villa",
+    "abbr": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Coventry Building Society Arena",
+   "scorers": []
+  },
+  {
+   "id": "401879207",
+   "comp": "eng.1",
+   "date": "2026-12-13T19:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "384",
+    "name": "Crystal Palace",
+    "short": "C Palace",
+    "abbr": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "360",
+    "name": "Manchester United",
+    "short": "Man Utd",
+    "abbr": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Selhurst Park",
+   "scorers": []
+  },
+  {
+   "id": "401879205",
+   "comp": "eng.1",
+   "date": "2026-12-14T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "306",
+    "name": "Hull City",
+    "short": "Hull",
+    "abbr": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "367",
+    "name": "Tottenham Hotspur",
+    "short": "Spurs",
+    "abbr": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "The MKM Stadium",
+   "scorers": []
+  },
+  {
+   "id": "401879203",
+   "comp": "eng.1",
+   "date": "2026-12-19T12:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "337",
+    "name": "Brentford",
+    "short": "Brentford",
+    "abbr": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "361",
+    "name": "Newcastle United",
+    "short": "Newcastle",
+    "abbr": "NEW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Gtech Community Stadium",
+   "scorers": []
+  },
+  {
+   "id": "401878740",
+   "comp": "eng.1",
+   "date": "2026-12-19T15:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "349",
+    "name": "AFC Bournemouth",
+    "short": "Bournemouth",
+    "abbr": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "388",
+    "name": "Coventry City",
+    "short": "Coventry",
+    "abbr": "COV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Vitality Stadium",
+   "scorers": []
+  },
+  {
+   "id": "401879201",
+   "comp": "eng.1",
+   "date": "2026-12-19T15:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "357",
+    "name": "Leeds United",
+    "short": "Leeds",
+    "abbr": "LEE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "370",
+    "name": "Fulham",
+    "short": "Fulham",
+    "abbr": "FUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Elland Road",
+   "scorers": []
+  },
+  {
+   "id": "401879199",
+   "comp": "eng.1",
+   "date": "2026-12-19T15:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "382",
+    "name": "Manchester City",
+    "short": "Man City",
+    "abbr": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "306",
+    "name": "Hull City",
+    "short": "Hull",
+    "abbr": "HUL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Etihad Stadium",
+   "scorers": []
+  },
+  {
+   "id": "401879200",
+   "comp": "eng.1",
+   "date": "2026-12-19T17:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "364",
+    "name": "Liverpool",
+    "short": "Liverpool",
+    "abbr": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "367",
+    "name": "Tottenham Hotspur",
+    "short": "Spurs",
+    "abbr": "TOT",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Anfield",
+   "scorers": []
+  },
+  {
+   "id": "401878739",
+   "comp": "eng.1",
+   "date": "2026-12-20T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "331",
+    "name": "Brighton & Hove Albion",
+    "short": "Brighton",
+    "abbr": "BHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "373",
+    "name": "Ipswich Town",
+    "short": "Ipswich",
+    "abbr": "IPS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "American Express Stadium",
+   "scorers": []
+  },
+  {
+   "id": "401879198",
+   "comp": "eng.1",
+   "date": "2026-12-20T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "393",
+    "name": "Nottingham Forest",
+    "short": "Nottm Forest",
+    "abbr": "NFO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "368",
+    "name": "Everton",
+    "short": "Everton",
+    "abbr": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "The City Ground",
+   "scorers": []
+  },
+  {
+   "id": "401878738",
+   "comp": "eng.1",
+   "date": "2026-12-20T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "366",
+    "name": "Sunderland",
+    "short": "Sunderland",
+    "abbr": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "384",
+    "name": "Crystal Palace",
+    "short": "C Palace",
+    "abbr": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stadium of Light",
+   "scorers": []
+  },
+  {
+   "id": "401879204",
+   "comp": "eng.1",
+   "date": "2026-12-20T16:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "359",
+    "name": "Arsenal",
+    "short": "Arsenal",
+    "abbr": "ARS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "360",
+    "name": "Manchester United",
+    "short": "Man Utd",
+    "abbr": "MAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Emirates Stadium",
+   "scorers": []
+  },
+  {
+   "id": "401879202",
+   "comp": "eng.1",
+   "date": "2026-12-21T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "363",
+    "name": "Chelsea",
+    "short": "Chelsea",
+    "abbr": "CHE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "362",
+    "name": "Aston Villa",
+    "short": "Aston Villa",
+    "abbr": "AVL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stamford Bridge",
+   "scorers": []
+  }
+ ],
+ "table": {
+  "season": "2026-27 English Premier League",
+  "groups": [
+   {
+    "name": "2026-27 English Premier League",
+    "rows": [
+     {
+      "rank": 1,
+      "id": "359",
+      "team": "Arsenal",
+      "short": "Arsenal",
+      "abbr": "ARS",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "played": "14",
+      "win": "9",
+      "draw": "4",
+      "loss": "1",
+      "gf": "21",
+      "ga": "11",
+      "gd": "+10",
+      "pts": "31",
+      "note": "Champions League",
+      "noteColor": "#81D6AC"
+     },
+     {
+      "rank": 2,
+      "id": "382",
+      "team": "Manchester City",
+      "short": "Man City",
+      "abbr": "MNC",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "played": "14",
+      "win": "8",
+      "draw": "3",
+      "loss": "3",
+      "gf": "27",
+      "ga": "17",
+      "gd": "+10",
+      "pts": "27",
+      "note": "Champions League",
+      "noteColor": "#81D6AC"
+     },
+     {
+      "rank": 3,
+      "id": "364",
+      "team": "Liverpool",
+      "short": "Liverpool",
+      "abbr": "LIV",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "played": "14",
+      "win": "7",
+      "draw": "4",
+      "loss": "3",
+      "gf": "21",
+      "ga": "15",
+      "gd": "+6",
+      "pts": "25",
+      "note": "Champions League",
+      "noteColor": "#81D6AC"
+     },
+     {
+      "rank": 4,
+      "id": "331",
+      "team": "Brighton & Hove Albion",
+      "short": "Brighton",
+      "abbr": "BHA",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "played": "14",
+      "win": "7",
+      "draw": "3",
+      "loss": "4",
+      "gf": "26",
+      "ga": "10",
+      "gd": "+16",
+      "pts": "24",
+      "note": "Champions League",
+      "noteColor": "#81D6AC"
+     },
+     {
+      "rank": 5,
+      "id": "357",
+      "team": "Leeds United",
+      "short": "Leeds",
+      "abbr": "LEE",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "played": "14",
+      "win": "6",
+      "draw": "5",
+      "loss": "3",
+      "gf": "19",
+      "ga": "12",
+      "gd": "+7",
+      "pts": "23",
+      "note": "Europa League",
+      "noteColor": "##B5E7CE"
+     },
+     {
+      "rank": 6,
+      "id": "337",
+      "team": "Brentford",
+      "short": "Brentford",
+      "abbr": "BRE",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "played": "14",
+      "win": "5",
+      "draw": "7",
+      "loss": "2",
+      "gf": "26",
+      "ga": "13",
+      "gd": "+13",
+      "pts": "22",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 7,
+      "id": "363",
+      "team": "Chelsea",
+      "short": "Chelsea",
+      "abbr": "CHE",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "played": "14",
+      "win": "7",
+      "draw": "1",
+      "loss": "6",
+      "gf": "27",
+      "ga": "24",
+      "gd": "+3",
+      "pts": "22",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 8,
+      "id": "349",
+      "team": "AFC Bournemouth",
+      "short": "Bournemouth",
+      "abbr": "BOU",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "played": "14",
+      "win": "6",
+      "draw": "4",
+      "loss": "4",
+      "gf": "20",
+      "ga": "17",
+      "gd": "+3",
+      "pts": "22",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 9,
+      "id": "306",
+      "team": "Hull City",
+      "short": "Hull",
+      "abbr": "HUL",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "played": "14",
+      "win": "5",
+      "draw": "6",
+      "loss": "3",
+      "gf": "19",
+      "ga": "14",
+      "gd": "+5",
+      "pts": "21",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 10,
+      "id": "367",
+      "team": "Tottenham Hotspur",
+      "short": "Spurs",
+      "abbr": "TOT",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "played": "14",
+      "win": "5",
+      "draw": "5",
+      "loss": "4",
+      "gf": "16",
+      "ga": "13",
+      "gd": "+3",
+      "pts": "20",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 11,
+      "id": "362",
+      "team": "Aston Villa",
+      "short": "Aston Villa",
+      "abbr": "AVL",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "played": "14",
+      "win": "4",
+      "draw": "7",
+      "loss": "3",
+      "gf": "21",
+      "ga": "23",
+      "gd": "-2",
+      "pts": "19",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 12,
+      "id": "361",
+      "team": "Newcastle United",
+      "short": "Newcastle",
+      "abbr": "NEW",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "played": "14",
+      "win": "5",
+      "draw": "4",
+      "loss": "5",
+      "gf": "18",
+      "ga": "20",
+      "gd": "-2",
+      "pts": "19",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 13,
+      "id": "368",
+      "team": "Everton",
+      "short": "Everton",
+      "abbr": "EVE",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "played": "14",
+      "win": "4",
+      "draw": "6",
+      "loss": "4",
+      "gf": "16",
+      "ga": "19",
+      "gd": "-3",
+      "pts": "18",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 14,
+      "id": "388",
+      "team": "Coventry City",
+      "short": "Coventry",
+      "abbr": "COV",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+      "played": "14",
+      "win": "5",
+      "draw": "0",
+      "loss": "9",
+      "gf": "16",
+      "ga": "27",
+      "gd": "-11",
+      "pts": "15",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 15,
+      "id": "393",
+      "team": "Nottingham Forest",
+      "short": "Nottm Forest",
+      "abbr": "NFO",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+      "played": "14",
+      "win": "3",
+      "draw": "5",
+      "loss": "6",
+      "gf": "13",
+      "ga": "18",
+      "gd": "-5",
+      "pts": "14",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 16,
+      "id": "370",
+      "team": "Fulham",
+      "short": "Fulham",
+      "abbr": "FUL",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "played": "14",
+      "win": "2",
+      "draw": "7",
+      "loss": "5",
+      "gf": "15",
+      "ga": "18",
+      "gd": "-3",
+      "pts": "13",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 17,
+      "id": "373",
+      "team": "Ipswich Town",
+      "short": "Ipswich",
+      "abbr": "IPS",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+      "played": "14",
+      "win": "3",
+      "draw": "3",
+      "loss": "8",
+      "gf": "18",
+      "ga": "28",
+      "gd": "-10",
+      "pts": "12",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 18,
+      "id": "366",
+      "team": "Sunderland",
+      "short": "Sunderland",
+      "abbr": "SUN",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "played": "14",
+      "win": "3",
+      "draw": "3",
+      "loss": "8",
+      "gf": "10",
+      "ga": "21",
+      "gd": "-11",
+      "pts": "12",
+      "note": "Relegation",
+      "noteColor": "#FF7F84"
+     },
+     {
+      "rank": 19,
+      "id": "360",
+      "team": "Manchester United",
+      "short": "Man Utd",
+      "abbr": "MAN",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "played": "14",
+      "win": "2",
+      "draw": "5",
+      "loss": "7",
+      "gf": "18",
+      "ga": "30",
+      "gd": "-12",
+      "pts": "11",
+      "note": "Relegation",
+      "noteColor": "#FF7F84"
+     },
+     {
+      "rank": 20,
+      "id": "384",
+      "team": "Crystal Palace",
+      "short": "C Palace",
+      "abbr": "CRY",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "played": "14",
+      "win": "2",
+      "draw": "2",
+      "loss": "10",
+      "gf": "18",
+      "ga": "35",
+      "gd": "-17",
+      "pts": "8",
+      "note": "Relegation",
+      "noteColor": "#FF7F84"
+     }
+    ]
+   }
+  ]
+ }
+}

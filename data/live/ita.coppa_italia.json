@@ -1,0 +1,186 @@
+{
+ "id": "ita.coppa_italia",
+ "name": "Coupe d'Italie",
+ "short": "Coppa",
+ "standings": false,
+ "secondary": true,
+ "matches": [
+  {
+   "id": "401912495",
+   "comp": "ita.coppa_italia",
+   "date": "2026-12-02T20:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+5'",
+   "home": {
+    "id": "2572",
+    "name": "Como",
+    "short": "Como",
+    "abbr": "COMO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "4050",
+    "name": "Cremonese",
+    "short": "Cremonese",
+    "abbr": "CRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Giuseppe Sinigaglia",
+   "scorers": [
+    {
+     "min": "70'",
+     "kind": "goal",
+     "team": "4050",
+     "s": "a",
+     "player": "Fellipe Jack",
+     "short": "Fellipe Jack",
+     "pid": "384367",
+     "label": "Fellipe Jack 70'"
+    },
+    {
+     "min": "88'",
+     "kind": "goal",
+     "team": "4050",
+     "s": "a",
+     "player": "Tommaso Berti",
+     "short": "T. Berti",
+     "pid": "323983",
+     "label": "Tommaso Berti 88'"
+    }
+   ]
+  },
+  {
+   "id": "401912261",
+   "comp": "ita.coppa_italia",
+   "date": "2026-12-03T20:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+3'",
+   "home": {
+    "id": "111",
+    "name": "Juventus",
+    "short": "Juventus",
+    "abbr": "JUV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "3997",
+    "name": "Sassuolo",
+    "short": "Sassuolo",
+    "abbr": "SAS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Allianz Stadium",
+   "scorers": [
+    {
+     "min": "11'",
+     "kind": "goal",
+     "team": "111",
+     "s": "h",
+     "player": "Douglas Luiz",
+     "short": "D. Luiz",
+     "pid": "320074",
+     "label": "Douglas Luiz 11'"
+    },
+    {
+     "min": "21'",
+     "kind": "og",
+     "team": "3997",
+     "s": "a",
+     "player": "Juan Cabal",
+     "short": "J. Cabal",
+     "pid": "24412",
+     "label": "Juan Cabal (csc) 21'"
+    },
+    {
+     "min": "43'",
+     "kind": "pen",
+     "team": "111",
+     "s": "h",
+     "player": "Randal Kolo Muani",
+     "short": "R. Kolo Muani",
+     "pid": "252971",
+     "label": "Randal Kolo Muani (sp) 43'"
+    }
+   ]
+  },
+  {
+   "id": "401912258",
+   "comp": "ita.coppa_italia",
+   "date": "2026-12-15T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "107",
+    "name": "Bologna",
+    "short": "Bologna",
+    "abbr": "BOL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "2923",
+    "name": "Palermo",
+    "short": "Palermo",
+    "abbr": "PAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Renato Dall'Ara",
+   "scorers": []
+  },
+  {
+   "id": "401912251",
+   "comp": "ita.coppa_italia",
+   "date": "2026-12-16T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "114",
+    "name": "Napoli",
+    "short": "Napoli",
+    "abbr": "NAP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "109",
+    "name": "Fiorentina",
+    "short": "Fiorentina",
+    "abbr": "FIO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stadio Diego Armando Maradona",
+   "scorers": []
+  }
+ ],
+ "table": null
+}

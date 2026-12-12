@@ -1,0 +1,134 @@
+{
+ "id": "eng.league_cup",
+ "name": "Coupe de la Ligue anglaise",
+ "short": "Carabao Cup",
+ "standings": false,
+ "secondary": true,
+ "matches": [
+  {
+   "id": "401932185",
+   "comp": "eng.league_cup",
+   "date": "2026-12-15T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "382",
+    "name": "Manchester City",
+    "short": "Man City",
+    "abbr": "MNC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "387",
+    "name": "Bradford City",
+    "short": "Bradford",
+    "abbr": "BRA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Etihad Stadium",
+   "scorers": []
+  },
+  {
+   "id": "401932163",
+   "comp": "eng.league_cup",
+   "date": "2026-12-16T19:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "384",
+    "name": "Crystal Palace",
+    "short": "C Palace",
+    "abbr": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "366",
+    "name": "Sunderland",
+    "short": "Sunderland",
+    "abbr": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Selhurst Park",
+   "scorers": []
+  },
+  {
+   "id": "401932187",
+   "comp": "eng.league_cup",
+   "date": "2026-12-16T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "364",
+    "name": "Liverpool",
+    "short": "Liverpool",
+    "abbr": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "349",
+    "name": "AFC Bournemouth",
+    "short": "Bournemouth",
+    "abbr": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Anfield",
+   "scorers": []
+  },
+  {
+   "id": "401932186",
+   "comp": "eng.league_cup",
+   "date": "2026-12-17T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "3891",
+    "name": "Fleetwood Town",
+    "short": "Fleetwood Town",
+    "abbr": "FLE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "368",
+    "name": "Everton",
+    "short": "Everton",
+    "abbr": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Highbury Stadium",
+   "scorers": []
+  }
+ ],
+ "table": null
+}
