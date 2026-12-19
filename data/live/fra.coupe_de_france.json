@@ -1,0 +1,1628 @@
+{
+ "id": "fra.coupe_de_france",
+ "name": "Coupe de France",
+ "short": "CdF",
+ "standings": false,
+ "secondary": true,
+ "matches": [
+  {
+   "id": "401937565",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-18T17:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "2502",
+    "name": "Nice",
+    "short": "Nice",
+    "abbr": "NICE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+    "score": "3",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "179",
+    "name": "Toulouse",
+    "short": "Toulouse",
+    "abbr": "TOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Allianz Riviera",
+   "scorers": [
+    {
+     "min": "41'",
+     "kind": "goal",
+     "team": "2502",
+     "s": "h",
+     "player": "Sofiane Diop",
+     "short": "S. Diop",
+     "pid": "276995",
+     "label": "Sofiane Diop 41'"
+    },
+    {
+     "min": "69'",
+     "kind": "goal",
+     "team": "179",
+     "s": "a",
+     "player": "Sion Oppong",
+     "short": "S. Oppong",
+     "pid": "399428",
+     "label": "Sion Oppong 69'"
+    },
+    {
+     "min": "71'",
+     "kind": "goal",
+     "team": "2502",
+     "s": "h",
+     "player": "Ali Abdi",
+     "short": "A. Abdi",
+     "pid": "265234",
+     "label": "Ali Abdi 71'"
+    },
+    {
+     "min": "90'+3'",
+     "kind": "goal",
+     "team": "2502",
+     "s": "h",
+     "player": "Nathan N'Goumou",
+     "short": "N. N'Goumou",
+     "pid": "282676",
+     "label": "Nathan N'Goumou 90'+3'"
+    }
+   ]
+  },
+  {
+   "id": "401937562",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-18T17:00Z",
+   "state": "post",
+   "status": "STATUS_FINAL_PEN",
+   "detail": "FT-Pens",
+   "clock": "97'",
+   "home": {
+    "id": "7730",
+    "name": "Nimes",
+    "short": "Nimes",
+    "abbr": "NIM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7730.png",
+    "score": "1",
+    "winner": true,
+    "so": 8
+   },
+   "away": {
+    "id": "21306",
+    "name": "AS Cannes",
+    "short": "Cannes",
+    "abbr": "ASC",
+    "logo": null,
+    "score": "1",
+    "winner": false,
+    "so": 7
+   },
+   "venue": "Stade des Antonins",
+   "scorers": [
+    {
+     "min": "1'",
+     "kind": "goal",
+     "team": "7730",
+     "s": "h",
+     "player": "Charif Benhamza",
+     "short": "C. Benhamza",
+     "pid": "269212",
+     "label": "Charif Benhamza 1'"
+    },
+    {
+     "min": "56'",
+     "kind": "goal",
+     "team": "21306",
+     "s": "a",
+     "player": "Raphael Gerbeaud",
+     "short": "R. Gerbeaud",
+     "pid": "355332",
+     "label": "Raphael Gerbeaud 56'"
+    }
+   ]
+  },
+  {
+   "id": "401937597",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-18T17:00Z",
+   "state": "post",
+   "status": "STATUS_FINAL_PEN",
+   "detail": "FT-Pens",
+   "clock": "96'",
+   "home": {
+    "id": "3243",
+    "name": "Stade de Reims",
+    "short": "Reims",
+    "abbr": "REIM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3243.png",
+    "score": "2",
+    "winner": true,
+    "so": 5
+   },
+   "away": {
+    "id": "9009",
+    "name": "Rouen",
+    "short": "Rouen",
+    "abbr": "ROU",
+    "logo": null,
+    "score": "2",
+    "winner": false,
+    "so": 3
+   },
+   "venue": "Stade Auguste Delaune",
+   "scorers": [
+    {
+     "min": "5'",
+     "kind": "goal",
+     "team": "9009",
+     "s": "a",
+     "player": "Malik Tchokounte",
+     "short": "M. Tchokounte",
+     "pid": "215127",
+     "label": "Malik Tchokounte 5'"
+    },
+    {
+     "min": "57'",
+     "kind": "goal",
+     "team": "3243",
+     "s": "h",
+     "player": "Ange Tia",
+     "short": "A. Tia",
+     "pid": "372081",
+     "label": "Ange Tia 57'"
+    },
+    {
+     "min": "71'",
+     "kind": "goal",
+     "team": "9009",
+     "s": "a",
+     "player": "Issiaka Kazamoko",
+     "short": "I. Kazamoko",
+     "pid": "313338",
+     "label": "Issiaka Kazamoko 71'"
+    },
+    {
+     "min": "77'",
+     "kind": "goal",
+     "team": "3243",
+     "s": "h",
+     "player": "Papus Naser Ouattara",
+     "short": "P. Ouattara",
+     "pid": "3144205",
+     "label": "Papus Naser Ouattara 77'"
+    }
+   ]
+  },
+  {
+   "id": "401937569",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-18T19:45Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "7733",
+    "name": "Bayonne",
+    "short": "Bayonne",
+    "abbr": "BAY",
+    "logo": null,
+    "score": "3",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "7868",
+    "name": "Angers",
+    "short": "Angers",
+    "abbr": "ANG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Didier-Deschamps",
+   "scorers": [
+    {
+     "min": "50'",
+     "kind": "goal",
+     "team": "7733",
+     "s": "h",
+     "player": "Mario Fortunato",
+     "short": "M. Fortunato",
+     "pid": "371670",
+     "label": "Mario Fortunato 50'"
+    },
+    {
+     "min": "78'",
+     "kind": "goal",
+     "team": "7733",
+     "s": "h",
+     "player": "Youssouf Koné",
+     "short": "Y. Koné",
+     "pid": "187905",
+     "label": "Youssouf Koné 78'"
+    },
+    {
+     "min": "88'",
+     "kind": "goal",
+     "team": "7733",
+     "s": "h",
+     "player": "Mehdi Nfati",
+     "short": "M. Nfati",
+     "pid": "3120957",
+     "label": "Mehdi Nfati 88'"
+    }
+   ]
+  },
+  {
+   "id": "401937571",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-18T19:45Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+3'",
+   "home": {
+    "id": "3171",
+    "name": "Clermont Foot",
+    "short": "Clermont Foot",
+    "abbr": "CLE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3171.png",
+    "score": "6",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "11884",
+    "name": "Red Star FC 93",
+    "short": "Red Star FC ",
+    "abbr": "RSFC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11884.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Gabriel-Montpied",
+   "scorers": [
+    {
+     "min": "2'",
+     "kind": "goal",
+     "team": "3171",
+     "s": "h",
+     "player": "Rominigue Kouamé",
+     "short": "R. Kouamé",
+     "pid": "241661",
+     "label": "Rominigue Kouamé 2'"
+    },
+    {
+     "min": "45'+1'",
+     "kind": "goal",
+     "team": "3171",
+     "s": "h",
+     "player": "Abdellah Baallal",
+     "short": "A. Baallal",
+     "pid": "367619",
+     "label": "Abdellah Baallal 45'+1'"
+    },
+    {
+     "min": "48'",
+     "kind": "goal",
+     "team": "3171",
+     "s": "h",
+     "player": "Ibrahim Coulibaly",
+     "short": "I. Coulibaly",
+     "pid": "159525",
+     "label": "Ibrahim Coulibaly 48'"
+    },
+    {
+     "min": "55'",
+     "kind": "goal",
+     "team": "3171",
+     "s": "h",
+     "player": "Abdellah Baallal",
+     "short": "A. Baallal",
+     "pid": "367619",
+     "label": "Abdellah Baallal 55'"
+    },
+    {
+     "min": "70'",
+     "kind": "goal",
+     "team": "11884",
+     "s": "a",
+     "player": "Kévin Cabral",
+     "short": "K. Cabral",
+     "pid": "281523",
+     "label": "Kévin Cabral 70'"
+    },
+    {
+     "min": "89'",
+     "kind": "goal",
+     "team": "3171",
+     "s": "h",
+     "player": "Enzo Cantero",
+     "short": "E. Cantero",
+     "pid": "408579",
+     "label": "Enzo Cantero 89'"
+    },
+    {
+     "min": "90'+3'",
+     "kind": "goal",
+     "team": "3171",
+     "s": "h",
+     "player": "Loïc Kouame",
+     "short": "L. Kouame",
+     "pid": "5337921",
+     "label": "Loïc Kouame 90'+3'"
+    }
+   ]
+  },
+  {
+   "id": "401937581",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-18T19:45Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'",
+   "home": {
+    "id": "134120",
+    "name": "Oberlauterbach",
+    "short": "Oberlauterbach",
+    "abbr": "OBE",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "180",
+    "name": "Strasbourg",
+    "short": "Strasbourg",
+    "abbr": "STR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+    "score": "8",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Stade de la Meinau",
+   "scorers": [
+    {
+     "min": "19'",
+     "kind": "pen",
+     "team": "180",
+     "s": "a",
+     "player": "Sebastian Nanasi",
+     "short": "S. Nanasi",
+     "pid": "303787",
+     "label": "Sebastian Nanasi (sp) 19'"
+    },
+    {
+     "min": "23'",
+     "kind": "goal",
+     "team": "180",
+     "s": "a",
+     "player": "Martial Godo",
+     "short": "M. Godo",
+     "pid": "348301",
+     "label": "Martial Godo 23'"
+    },
+    {
+     "min": "29'",
+     "kind": "goal",
+     "team": "180",
+     "s": "a",
+     "player": "Jacobo Ortega Conde",
+     "short": "J. Ortega Conde",
+     "pid": "3117410",
+     "label": "Jacobo Ortega Conde 29'"
+    },
+    {
+     "min": "36'",
+     "kind": "goal",
+     "team": "180",
+     "s": "a",
+     "player": "Sebastian Nanasi",
+     "short": "S. Nanasi",
+     "pid": "303787",
+     "label": "Sebastian Nanasi 36'"
+    },
+    {
+     "min": "55'",
+     "kind": "goal",
+     "team": "180",
+     "s": "a",
+     "player": "Jacobo Ortega Conde",
+     "short": "J. Ortega Conde",
+     "pid": "3117410",
+     "label": "Jacobo Ortega Conde 55'"
+    },
+    {
+     "min": "60'",
+     "kind": "goal",
+     "team": "180",
+     "s": "a",
+     "player": "Jacobo Ortega Conde",
+     "short": "J. Ortega Conde",
+     "pid": "3117410",
+     "label": "Jacobo Ortega Conde 60'"
+    },
+    {
+     "min": "67'",
+     "kind": "goal",
+     "team": "180",
+     "s": "a",
+     "player": "Jacobo Ortega Conde",
+     "short": "J. Ortega Conde",
+     "pid": "3117410",
+     "label": "Jacobo Ortega Conde 67'"
+    },
+    {
+     "min": "85'",
+     "kind": "goal",
+     "team": "180",
+     "s": "a",
+     "player": "Yoann Becker",
+     "short": "Y. Becker",
+     "pid": "418786",
+     "label": "Yoann Becker 85'"
+    }
+   ]
+  },
+  {
+   "id": "401937579",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-18T19:45Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+3'",
+   "home": {
+    "id": "134148",
+    "name": "Stade Bordelais",
+    "short": "Stade Bordelais",
+    "abbr": "BOR",
+    "logo": null,
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "273",
+    "name": "Lorient",
+    "short": "Lorient",
+    "abbr": "LOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+    "score": "5",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Stade Sainte-Germaine",
+   "scorers": [
+    {
+     "min": "22'",
+     "kind": "goal",
+     "team": "273",
+     "s": "a",
+     "player": "Isak Jensen",
+     "short": "I. Jensen",
+     "pid": "309651",
+     "label": "Isak Jensen 22'"
+    },
+    {
+     "min": "30'",
+     "kind": "goal",
+     "team": "273",
+     "s": "a",
+     "player": "Mamadou Koné",
+     "short": "M. Koné",
+     "pid": "416429",
+     "label": "Mamadou Koné 30'"
+    },
+    {
+     "min": "42'",
+     "kind": "goal",
+     "team": "273",
+     "s": "a",
+     "player": "Mamadou Koné",
+     "short": "M. Koné",
+     "pid": "416429",
+     "label": "Mamadou Koné 42'"
+    },
+    {
+     "min": "62'",
+     "kind": "goal",
+     "team": "273",
+     "s": "a",
+     "player": "Gabin Bernardeau",
+     "short": "G. Bernardeau",
+     "pid": "397392",
+     "label": "Gabin Bernardeau 62'"
+    },
+    {
+     "min": "68'",
+     "kind": "goal",
+     "team": "273",
+     "s": "a",
+     "player": "Tosin Aiyegun",
+     "short": "T. Aiyegun",
+     "pid": "258100",
+     "label": "Tosin Aiyegun 68'"
+    },
+    {
+     "min": "70'",
+     "kind": "goal",
+     "team": "134148",
+     "s": "h",
+     "player": "Robin Lavignette",
+     "short": "R. Lavignette",
+     "pid": "5331506",
+     "label": "Robin Lavignette 70'"
+    }
+   ]
+  },
+  {
+   "id": "401937593",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-18T19:45Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "10675",
+    "name": "Versailles 78",
+    "short": "Versailles",
+    "abbr": "VER",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10675.png",
+    "score": "3",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "165",
+    "name": "Nantes",
+    "short": "Nantes",
+    "abbr": "NAN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/165.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Sébastien Charléty",
+   "scorers": [
+    {
+     "min": "11'",
+     "kind": "goal",
+     "team": "10675",
+     "s": "h",
+     "player": "Cedric Odzoumo",
+     "short": "C. Odzoumo",
+     "pid": "269268",
+     "label": "Cedric Odzoumo 11'"
+    },
+    {
+     "min": "41'",
+     "kind": "goal",
+     "team": "10675",
+     "s": "h",
+     "player": "Shelton Guillaume",
+     "short": "S. Guillaume",
+     "pid": "3116612",
+     "label": "Shelton Guillaume 41'"
+    },
+    {
+     "min": "64'",
+     "kind": "og",
+     "team": "10675",
+     "s": "h",
+     "player": "Maxime Dupé",
+     "short": "M. Dupé",
+     "pid": "157963",
+     "label": "Maxime Dupé (csc) 64'"
+    }
+   ]
+  },
+  {
+   "id": "401937563",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-18T20:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+7'",
+   "home": {
+    "id": "14439",
+    "name": "Pontarlier",
+    "short": "Pontarlier",
+    "abbr": "PON",
+    "logo": null,
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "178",
+    "name": "Saint-Étienne",
+    "short": "St. Étienne",
+    "abbr": "ASSE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/178.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Stade Leo Lagrange",
+   "scorers": [
+    {
+     "min": "45'",
+     "kind": "goal",
+     "team": "178",
+     "s": "a",
+     "player": "Ben Old",
+     "short": "B. Old",
+     "pid": "297802",
+     "label": "Ben Old 45'"
+    },
+    {
+     "min": "84'",
+     "kind": "goal",
+     "team": "14439",
+     "s": "h",
+     "player": "Valentin Helfer-Lebert",
+     "short": "V. Helfer-Lebert",
+     "pid": "5329062",
+     "label": "Valentin Helfer-Lebert 84'"
+    },
+    {
+     "min": "85'",
+     "kind": "goal",
+     "team": "178",
+     "s": "a",
+     "player": "Ben Old",
+     "short": "B. Old",
+     "pid": "297802",
+     "label": "Ben Old 85'"
+    }
+   ]
+  },
+  {
+   "id": "401937598",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-19T12:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "134085",
+    "name": "Les Ulis",
+    "short": "Les Ulis",
+    "abbr": "ULS",
+    "logo": null,
+    "score": "1",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "10689",
+    "name": "St-Ouen L'Aumone",
+    "short": "St-Ouen L'Au",
+    "abbr": "STO",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Jean-Marc Salinier 1",
+   "scorers": [
+    {
+     "min": "2'",
+     "kind": "goal",
+     "team": "134085",
+     "s": "h",
+     "player": "Coumada Dole",
+     "short": "C. Dole",
+     "pid": "5332411",
+     "label": "Coumada Dole 2'"
+    }
+   ]
+  },
+  {
+   "id": "401937594",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-19T14:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+5'",
+   "home": {
+    "id": "21303",
+    "name": "ES Thaon",
+    "short": "Thaon",
+    "abbr": "EST",
+    "logo": null,
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "7721",
+    "name": "US Quevilly",
+    "short": "US Quevilly",
+    "abbr": "USQR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7721.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Robert Sayer",
+   "scorers": [
+    {
+     "min": "2'",
+     "kind": "goal",
+     "team": "7721",
+     "s": "a",
+     "player": "Djibril Sarr",
+     "short": "D. Sarr",
+     "pid": "3121235",
+     "label": "Djibril Sarr 2'"
+    },
+    {
+     "min": "53'",
+     "kind": "goal",
+     "team": "21303",
+     "s": "h",
+     "player": "Thibaut Barbason",
+     "short": "T. Barbason",
+     "pid": "5329210",
+     "label": "Thibaut Barbason 53'"
+    },
+    {
+     "min": "62'",
+     "kind": "goal",
+     "team": "21303",
+     "s": "h",
+     "player": "Matt Condi",
+     "short": "M. Condi",
+     "pid": "356612",
+     "label": "Matt Condi 62'"
+    }
+   ]
+  },
+  {
+   "id": "401937595",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-19T14:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+1'",
+   "home": {
+    "id": "11880",
+    "name": "FC Chambly",
+    "short": "FC Chambly",
+    "abbr": "CHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11880.png",
+    "score": "4",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "9010",
+    "name": "Epinal",
+    "short": "Epinal",
+    "abbr": "EPI",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Walter Luzi",
+   "scorers": [
+    {
+     "min": "45'",
+     "kind": "goal",
+     "team": "11880",
+     "s": "h",
+     "player": "Anthony George",
+     "short": "A. George",
+     "pid": "3131733",
+     "label": "Anthony George 45'"
+    },
+    {
+     "min": "45'+1'",
+     "kind": "goal",
+     "team": "11880",
+     "s": "h",
+     "player": "Jared Khasa",
+     "short": "J. Khasa",
+     "pid": "282391",
+     "label": "Jared Khasa 45'+1'"
+    },
+    {
+     "min": "61'",
+     "kind": "goal",
+     "team": "11880",
+     "s": "h",
+     "player": "Leon Delpech",
+     "short": "L. Delpech",
+     "pid": "323932",
+     "label": "Leon Delpech 61'"
+    },
+    {
+     "min": "74'",
+     "kind": "goal",
+     "team": "11880",
+     "s": "h",
+     "player": "Anthony George",
+     "short": "A. George",
+     "pid": "3131733",
+     "label": "Anthony George 74'"
+    }
+   ]
+  },
+  {
+   "id": "401937575",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-19T14:30Z",
+   "state": "post",
+   "status": "STATUS_FINAL_PEN",
+   "detail": "FT-Pens",
+   "clock": "95'",
+   "home": {
+    "id": "19388",
+    "name": "FC Limonest",
+    "short": "Limonest",
+    "abbr": "LIM",
+    "logo": null,
+    "score": "1",
+    "winner": false,
+    "so": 2
+   },
+   "away": {
+    "id": "18066",
+    "name": "Annecy",
+    "short": "Annecy",
+    "abbr": "ANN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18066.png",
+    "score": "1",
+    "winner": true,
+    "so": 4
+   },
+   "venue": "Stade Courtois Fillot",
+   "scorers": [
+    {
+     "min": "18'",
+     "kind": "goal",
+     "team": "18066",
+     "s": "a",
+     "player": "Clément Billemaz",
+     "short": "C. Billemaz",
+     "pid": "272616",
+     "label": "Clément Billemaz 18'"
+    },
+    {
+     "min": "49'",
+     "kind": "goal",
+     "team": "19388",
+     "s": "h",
+     "player": "Théo Braillon",
+     "short": "T. Braillon",
+     "pid": "5329405",
+     "label": "Théo Braillon 49'"
+    }
+   ]
+  },
+  {
+   "id": "401937561",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-19T14:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+5'",
+   "home": {
+    "id": "274",
+    "name": "Montpellier",
+    "short": "Montpellier",
+    "abbr": "MON",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/274.png",
+    "score": "4",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "21769",
+    "name": "La Tamponnaise",
+    "short": "La Tamponnaise",
+    "abbr": "LAT",
+    "logo": null,
+    "score": "2",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade de la Mosson",
+   "scorers": [
+    {
+     "min": "5'",
+     "kind": "goal",
+     "team": "21769",
+     "s": "a",
+     "player": "Loïc Rivière",
+     "short": "L. Rivière",
+     "pid": "356535",
+     "label": "Loïc Rivière 5'"
+    },
+    {
+     "min": "17'",
+     "kind": "goal",
+     "team": "274",
+     "s": "h",
+     "player": "Everson",
+     "short": "Everson",
+     "pid": "329424",
+     "label": "Everson 17'"
+    },
+    {
+     "min": "68'",
+     "kind": "goal",
+     "team": "274",
+     "s": "h",
+     "player": "Mamadou Camara",
+     "short": "M. Camara",
+     "pid": "73342",
+     "label": "Mamadou Camara 68'"
+    },
+    {
+     "min": "71'",
+     "kind": "pen",
+     "team": "274",
+     "s": "h",
+     "player": "Mamadou Camara",
+     "short": "M. Camara",
+     "pid": "73342",
+     "label": "Mamadou Camara (sp) 71'"
+    },
+    {
+     "min": "75'",
+     "kind": "goal",
+     "team": "21769",
+     "s": "a",
+     "player": "Mehdi Haddadou",
+     "short": "M. Haddadou",
+     "pid": "5330570",
+     "label": "Mehdi Haddadou 75'"
+    },
+    {
+     "min": "88'",
+     "kind": "goal",
+     "team": "274",
+     "s": "h",
+     "player": "Grégory Ayem",
+     "short": "G. Ayem",
+     "pid": "3115001",
+     "label": "Grégory Ayem 88'"
+    }
+   ]
+  },
+  {
+   "id": "401937567",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-19T14:30Z",
+   "state": "post",
+   "status": "STATUS_FINAL_PEN",
+   "detail": "FT-Pens",
+   "clock": "97'",
+   "home": {
+    "id": "19386",
+    "name": "Saint-Pryvé Saint Hilaire",
+    "short": "Saint-PH",
+    "abbr": "SPS",
+    "logo": null,
+    "score": "1",
+    "winner": true,
+    "so": 3
+   },
+   "away": {
+    "id": "17483",
+    "name": "Orléans",
+    "short": "Orléans",
+    "abbr": "ORL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17483.png",
+    "score": "1",
+    "winner": false,
+    "so": 1
+   },
+   "venue": "Stade du Grand Clos",
+   "scorers": [
+    {
+     "min": "45'+1'",
+     "kind": "pen",
+     "team": "17483",
+     "s": "a",
+     "player": "Robin Legendre",
+     "short": "R. Legendre",
+     "pid": "367722",
+     "label": "Robin Legendre (sp) 45'+1'"
+    },
+    {
+     "min": "90'+2'",
+     "kind": "pen",
+     "team": "19386",
+     "s": "h",
+     "player": "Carnejy Antoine",
+     "short": "C. Antoine",
+     "pid": "301266",
+     "label": "Carnejy Antoine (sp) 90'+2'"
+    }
+   ]
+  },
+  {
+   "id": "401937572",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-19T17:00Z",
+   "state": "in",
+   "status": "STATUS_FIRST_HALF",
+   "detail": "44'",
+   "clock": "44'",
+   "home": {
+    "id": "7729",
+    "name": "Chateaubriant",
+    "short": "Chateaubrian",
+    "abbr": "CHA",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "6997",
+    "name": "Brest",
+    "short": "Brest",
+    "abbr": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade de la Ville en Bois",
+   "scorers": []
+  },
+  {
+   "id": "401937576",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-19T17:00Z",
+   "state": "in",
+   "status": "STATUS_FIRST_HALF",
+   "detail": "44'",
+   "clock": "44'",
+   "home": {
+    "id": "21772",
+    "name": "Lannion",
+    "short": "Lannion",
+    "abbr": "LAN",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "2697",
+    "name": "Le Mans",
+    "short": "Le Mans",
+    "abbr": "MNS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade René-Guillou",
+   "scorers": []
+  },
+  {
+   "id": "401937582",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-19T17:00Z",
+   "state": "in",
+   "status": "STATUS_FIRST_HALF",
+   "detail": "45'",
+   "clock": "45'",
+   "home": {
+    "id": "22139",
+    "name": "Racing Club de France",
+    "short": "Racing CF",
+    "abbr": "RCF",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "3236",
+    "name": "Le Havre AC",
+    "short": "Le Havre AC",
+    "abbr": "HAC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Léo-Lagrange",
+   "scorers": []
+  },
+  {
+   "id": "401937560",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-19T17:00Z",
+   "state": "in",
+   "status": "STATUS_FIRST_HALF",
+   "detail": "45'",
+   "clock": "45'",
+   "home": {
+    "id": "134089",
+    "name": "St Paul en Jarez",
+    "short": "Jarez",
+    "abbr": "JAR",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "170",
+    "name": "Troyes",
+    "short": "Troyes",
+    "abbr": "TRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+    "score": "3",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Geoffroy Guichard",
+   "scorers": [
+    {
+     "min": "12'",
+     "kind": "goal",
+     "team": "170",
+     "s": "a",
+     "player": "Lucas Maronnier",
+     "short": "L. Maronnier",
+     "pid": "334281",
+     "label": "Lucas Maronnier 12'"
+    },
+    {
+     "min": "13'",
+     "kind": "goal",
+     "team": "170",
+     "s": "a",
+     "player": "Hugo Picard",
+     "short": "H. Picard",
+     "pid": "351379",
+     "label": "Hugo Picard 13'"
+    },
+    {
+     "min": "41'",
+     "kind": "goal",
+     "team": "170",
+     "s": "a",
+     "player": "Christ Batola",
+     "short": "C. Batola",
+     "pid": "403998",
+     "label": "Christ Batola 41'"
+    }
+   ]
+  },
+  {
+   "id": "401937564",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-19T17:00Z",
+   "state": "in",
+   "status": "STATUS_FIRST_HALF",
+   "detail": "45'",
+   "clock": "45'",
+   "home": {
+    "id": "134092",
+    "name": "Union Cosnoise",
+    "short": "Cosnoise",
+    "abbr": "COS",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "172",
+    "name": "AJ Auxerre",
+    "short": "Auxerre",
+    "abbr": "AUX",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade de l'Abbé-Deschamps",
+   "scorers": []
+  },
+  {
+   "id": "401937577",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-19T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "134087",
+    "name": "Saint-Pierre Milizac",
+    "short": "SP Milizac",
+    "abbr": "MIL",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "160",
+    "name": "Paris Saint-Germain",
+    "short": "PSG",
+    "abbr": "PSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Francis-Le Blé",
+   "scorers": []
+  },
+  {
+   "id": "401937566",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-20T13:45Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "134106",
+    "name": "Castanet",
+    "short": "Castanet",
+    "abbr": "CAS",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "176",
+    "name": "Marseille",
+    "short": "Marseille",
+    "abbr": "OLM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stadium Municipal de Toulouse",
+   "scorers": []
+  },
+  {
+   "id": "401937584",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-20T13:45Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "167",
+    "name": "Lyon",
+    "short": "Lyon",
+    "abbr": "LYON",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "3267",
+    "name": "AS Nancy Lorraine",
+    "short": "Nancy",
+    "abbr": "ASNL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3267.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Groupama Stadium",
+   "scorers": []
+  },
+  {
+   "id": "401937599",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-20T13:45Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "6851",
+    "name": "Paris FC",
+    "short": "Paris FC",
+    "abbr": "PAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "272",
+    "name": "Sochaux",
+    "short": "Sochaux",
+    "abbr": "SOC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/272.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Jean Bouin",
+   "scorers": []
+  },
+  {
+   "id": "401937568",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-20T13:45Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "12957",
+    "name": "Sablé FC",
+    "short": "Sablé FC",
+    "abbr": "SAB",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "169",
+    "name": "Stade Rennais",
+    "short": "Rennes",
+    "abbr": "REN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Rémy Lambert",
+   "scorers": []
+  },
+  {
+   "id": "401937596",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-20T13:45Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "6732",
+    "name": "Valenciennes",
+    "short": "Valenciennes",
+    "abbr": "VAFC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6732.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "166",
+    "name": "Lille",
+    "short": "Lille",
+    "abbr": "LILL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade du Hainaut",
+   "scorers": []
+  },
+  {
+   "id": "401937570",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-20T16:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "16925",
+    "name": "Bressuire",
+    "short": "Bressuire",
+    "abbr": "BRE",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "17621",
+    "name": "Anglet Genets",
+    "short": "Anglet Genets",
+    "abbr": "ANG",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Alain Metayer",
+   "scorers": []
+  },
+  {
+   "id": "401937578",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-20T16:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "18400",
+    "name": "FC Fleury 91",
+    "short": "FC Fleury 91",
+    "abbr": "F91",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "7718",
+    "name": "Concarneau",
+    "short": "Concarneau",
+    "abbr": "CON",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7718.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Robert Bobin",
+   "scorers": []
+  },
+  {
+   "id": "401937583",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-20T16:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "134101",
+    "name": "Pays de Saint-Omer",
+    "short": "Saint-Omer",
+    "abbr": "PAY",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "18064",
+    "name": "Racing Besancon",
+    "short": "Racing Besan",
+    "abbr": "BES",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Gaston Bonnet",
+   "scorers": []
+  },
+  {
+   "id": "401937573",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-20T16:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "134135",
+    "name": "Riviera",
+    "short": "Riviera",
+    "abbr": "RIV",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "174",
+    "name": "AS Monaco",
+    "short": "Monaco",
+    "abbr": "MON",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Charles Ehrmann",
+   "scorers": []
+  },
+  {
+   "id": "401937574",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-20T16:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "17623",
+    "name": "US Marseille Endoume",
+    "short": "US Marseille",
+    "abbr": "USM",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "11895",
+    "name": "Bourg-Peronnas",
+    "short": "Bourg-Peronnas",
+    "abbr": "FBBP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11895.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Malpasse",
+   "scorers": []
+  },
+  {
+   "id": "401937580",
+   "comp": "fra.coupe_de_france",
+   "date": "2026-12-20T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "175",
+    "name": "Lens",
+    "short": "Lens",
+    "abbr": "RCL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "134129",
+    "name": "Reipertswiller",
+    "short": "Reiperts",
+    "abbr": "REI",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Bollaert-Delelis",
+   "scorers": []
+  }
+ ],
+ "table": null
+}

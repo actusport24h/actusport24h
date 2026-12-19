@@ -1,0 +1,1495 @@
+{
+ "id": "ger.1",
+ "name": "Bundesliga",
+ "short": "Bundesliga",
+ "standings": true,
+ "matches": [
+  {
+   "id": "401884704",
+   "comp": "ger.1",
+   "date": "2026-12-11T19:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "127",
+    "name": "Hamburg SV",
+    "short": "Hamburg",
+    "abbr": "HSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "133",
+    "name": "Schalke 04",
+    "short": "Schalke",
+    "abbr": "S04",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+    "score": "3",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Volksparkstadion",
+   "scorers": [
+    {
+     "min": "10'",
+     "kind": "goal",
+     "team": "133",
+     "s": "a",
+     "player": "Kenan Karaman",
+     "short": "K. Karaman",
+     "pid": "188057",
+     "label": "Kenan Karaman 10'"
+    },
+    {
+     "min": "11'",
+     "kind": "goal",
+     "team": "133",
+     "s": "a",
+     "player": "Moussa Sylla",
+     "short": "M. Sylla",
+     "pid": "40791",
+     "label": "Moussa Sylla 11'"
+    },
+    {
+     "min": "45'+4'",
+     "kind": "goal",
+     "team": "133",
+     "s": "a",
+     "player": "Hwang Hee-Chan",
+     "short": "H. Hee-Chan",
+     "pid": "237224",
+     "label": "Hwang Hee-Chan 45'+4'"
+    },
+    {
+     "min": "83'",
+     "kind": "goal",
+     "team": "127",
+     "s": "h",
+     "player": "Sebastiaan Bornauw",
+     "short": "S. Bornauw",
+     "pid": "271130",
+     "label": "Sebastiaan Bornauw 83'"
+    }
+   ]
+  },
+  {
+   "id": "401884709",
+   "comp": "ger.1",
+   "date": "2026-12-12T14:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+5'",
+   "home": {
+    "id": "124",
+    "name": "Borussia Dortmund",
+    "short": "Dortmund",
+    "abbr": "DOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+    "score": "4",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "3841",
+    "name": "FC Augsburg",
+    "short": "Augsburg",
+    "abbr": "FCA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+    "score": "2",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Signal Iduna Park",
+   "scorers": [
+    {
+     "min": "17'",
+     "kind": "og",
+     "team": "124",
+     "s": "h",
+     "player": "Juma Bah",
+     "short": "J. Bah",
+     "pid": "370703",
+     "label": "Juma Bah (csc) 17'"
+    },
+    {
+     "min": "27'",
+     "kind": "goal",
+     "team": "124",
+     "s": "h",
+     "player": "Fábio Silva",
+     "short": "F. Silva",
+     "pid": "291629",
+     "label": "Fábio Silva 27'"
+    },
+    {
+     "min": "36'",
+     "kind": "goal",
+     "team": "124",
+     "s": "h",
+     "player": "Felix Nmecha",
+     "short": "F. Nmecha",
+     "pid": "281122",
+     "label": "Felix Nmecha 36'"
+    },
+    {
+     "min": "41'",
+     "kind": "goal",
+     "team": "124",
+     "s": "h",
+     "player": "Serhou Guirassy",
+     "short": "S. Guirassy",
+     "pid": "186381",
+     "label": "Serhou Guirassy 41'"
+    },
+    {
+     "min": "46'",
+     "kind": "goal",
+     "team": "3841",
+     "s": "a",
+     "player": "Anton Kade",
+     "short": "A. Kade",
+     "pid": "333837",
+     "label": "Anton Kade 46'"
+    },
+    {
+     "min": "69'",
+     "kind": "goal",
+     "team": "3841",
+     "s": "a",
+     "player": "Fabian Rieder",
+     "short": "F. Rieder",
+     "pid": "308908",
+     "label": "Fabian Rieder 69'"
+    }
+   ]
+  },
+  {
+   "id": "401884703",
+   "comp": "ger.1",
+   "date": "2026-12-12T14:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+2'",
+   "home": {
+    "id": "122",
+    "name": "FC Cologne",
+    "short": "Cologne",
+    "abbr": "KOE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+    "score": "4",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "11420",
+    "name": "RB Leipzig",
+    "short": "RB Leipzig",
+    "abbr": "RBL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "RheinEnergieStadion",
+   "scorers": [
+    {
+     "min": "5'",
+     "kind": "goal",
+     "team": "122",
+     "s": "h",
+     "player": "Mikey Moore",
+     "short": "M. Moore",
+     "pid": "365332",
+     "label": "Mikey Moore 5'"
+    },
+    {
+     "min": "32'",
+     "kind": "goal",
+     "team": "122",
+     "s": "h",
+     "player": "Mikey Moore",
+     "short": "M. Moore",
+     "pid": "365332",
+     "label": "Mikey Moore 32'"
+    },
+    {
+     "min": "36'",
+     "kind": "pen",
+     "team": "122",
+     "s": "h",
+     "player": "Said El Mala",
+     "short": "S. El Mala",
+     "pid": "380795",
+     "label": "Said El Mala (sp) 36'"
+    },
+    {
+     "min": "45'",
+     "kind": "goal",
+     "team": "11420",
+     "s": "a",
+     "player": "Christoph Baumgartner",
+     "short": "C. Baumgartner",
+     "pid": "274897",
+     "label": "Christoph Baumgartner 45'"
+    },
+    {
+     "min": "72'",
+     "kind": "goal",
+     "team": "122",
+     "s": "h",
+     "player": "Ragnar Ache",
+     "short": "R. Ache",
+     "pid": "255355",
+     "label": "Ragnar Ache 72'"
+    }
+   ]
+  },
+  {
+   "id": "401884701",
+   "comp": "ger.1",
+   "date": "2026-12-12T14:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "3307",
+    "name": "SC Paderborn 07",
+    "short": "Paderborn",
+    "abbr": "SCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "10388",
+    "name": "SV Elversberg",
+    "short": "Elversberg",
+    "abbr": "ELV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+    "score": "4",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Home Deluxe Arena",
+   "scorers": [
+    {
+     "min": "43'",
+     "kind": "goal",
+     "team": "10388",
+     "s": "a",
+     "player": "Lukas Petkov",
+     "short": "L. Petkov",
+     "pid": "310692",
+     "label": "Lukas Petkov 43'"
+    },
+    {
+     "min": "45'+1'",
+     "kind": "goal",
+     "team": "10388",
+     "s": "a",
+     "player": "Francis-Ikechukwu Onyeka",
+     "short": "F. Onyeka",
+     "pid": "379180",
+     "label": "Francis-Ikechukwu Onyeka 45'+1'"
+    },
+    {
+     "min": "49'",
+     "kind": "goal",
+     "team": "10388",
+     "s": "a",
+     "player": "Noel Futkeu",
+     "short": "N. Futkeu",
+     "pid": "306991",
+     "label": "Noel Futkeu 49'"
+    },
+    {
+     "min": "51'",
+     "kind": "goal",
+     "team": "10388",
+     "s": "a",
+     "player": "Francis-Ikechukwu Onyeka",
+     "short": "F. Onyeka",
+     "pid": "379180",
+     "label": "Francis-Ikechukwu Onyeka 51'"
+    },
+    {
+     "min": "81'",
+     "kind": "goal",
+     "team": "3307",
+     "s": "h",
+     "player": "Deniz Zeitler",
+     "short": "D. Zeitler",
+     "pid": "386466",
+     "label": "Deniz Zeitler 81'"
+    }
+   ]
+  },
+  {
+   "id": "401884708",
+   "comp": "ger.1",
+   "date": "2026-12-12T14:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+6'",
+   "home": {
+    "id": "134",
+    "name": "VfB Stuttgart",
+    "short": "Stuttgart",
+    "abbr": "VFB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "598",
+    "name": "1. FC Union Berlin",
+    "short": "Union Berlin",
+    "abbr": "FCU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "MHPArena",
+   "scorers": [
+    {
+     "min": "37'",
+     "kind": "goal",
+     "team": "134",
+     "s": "h",
+     "player": "Chris Führich",
+     "short": "C. Führich",
+     "pid": "268951",
+     "label": "Chris Führich 37'"
+    },
+    {
+     "min": "65'",
+     "kind": "goal",
+     "team": "134",
+     "s": "h",
+     "player": "Bilal El Khannouss",
+     "short": "B. El Khannouss",
+     "pid": "336595",
+     "label": "Bilal El Khannouss 65'"
+    },
+    {
+     "min": "75'",
+     "kind": "goal",
+     "team": "598",
+     "s": "a",
+     "player": "Tom Rothe",
+     "short": "T. Rothe",
+     "pid": "324269",
+     "label": "Tom Rothe 75'"
+    }
+   ]
+  },
+  {
+   "id": "401884705",
+   "comp": "ger.1",
+   "date": "2026-12-12T17:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "268",
+    "name": "Borussia Mönchengladbach",
+    "short": "Gladbach",
+    "abbr": "BMG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+    "score": "2",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "125",
+    "name": "Eintracht Frankfurt",
+    "short": "Frankfurt",
+    "abbr": "SGE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+    "score": "2",
+    "winner": false,
+    "so": null
+   },
+   "venue": "BORUSSIA-PARK",
+   "scorers": [
+    {
+     "min": "6'",
+     "kind": "goal",
+     "team": "268",
+     "s": "h",
+     "player": "Florian Neuhaus",
+     "short": "F. Neuhaus",
+     "pid": "238527",
+     "label": "Florian Neuhaus 6'"
+    },
+    {
+     "min": "36'",
+     "kind": "goal",
+     "team": "125",
+     "s": "a",
+     "player": "Younes Ebnoutalib",
+     "short": "Y. Ebnoutalib",
+     "pid": "359793",
+     "label": "Younes Ebnoutalib 36'"
+    },
+    {
+     "min": "67'",
+     "kind": "goal",
+     "team": "268",
+     "s": "h",
+     "player": "Wael Mohya",
+     "short": "W. Mohya",
+     "pid": "408539",
+     "label": "Wael Mohya 67'"
+    },
+    {
+     "min": "79'",
+     "kind": "goal",
+     "team": "125",
+     "s": "a",
+     "player": "Jeremiaha Maluze",
+     "short": "J. Maluze",
+     "pid": "406374",
+     "label": "Jeremiaha Maluze 79'"
+    }
+   ]
+  },
+  {
+   "id": "401884706",
+   "comp": "ger.1",
+   "date": "2026-12-13T14:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+2'",
+   "home": {
+    "id": "2950",
+    "name": "Mainz",
+    "short": "Mainz",
+    "abbr": "M05",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "126",
+    "name": "SC Freiburg",
+    "short": "Freiburg",
+    "abbr": "SCF",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+    "score": "4",
+    "winner": true,
+    "so": null
+   },
+   "venue": "MEWA ARENA",
+   "scorers": [
+    {
+     "min": "1'",
+     "kind": "goal",
+     "team": "2950",
+     "s": "h",
+     "player": "Ransford-Yeboah Königsdörffer",
+     "short": "R. Königsdörffer",
+     "pid": "300961",
+     "label": "Ransford-Yeboah Königsdörffer 1'"
+    },
+    {
+     "min": "8'",
+     "kind": "goal",
+     "team": "126",
+     "s": "a",
+     "player": "Igor Matanovic",
+     "short": "I. Matanovic",
+     "pid": "310883",
+     "label": "Igor Matanovic 8'"
+    },
+    {
+     "min": "35'",
+     "kind": "goal",
+     "team": "126",
+     "s": "a",
+     "player": "Igor Matanovic",
+     "short": "I. Matanovic",
+     "pid": "310883",
+     "label": "Igor Matanovic 35'"
+    },
+    {
+     "min": "79'",
+     "kind": "goal",
+     "team": "126",
+     "s": "a",
+     "player": "Niklas Beste",
+     "short": "N. Beste",
+     "pid": "231190",
+     "label": "Niklas Beste 79'"
+    },
+    {
+     "min": "86'",
+     "kind": "goal",
+     "team": "126",
+     "s": "a",
+     "player": "Yuito Suzuki",
+     "short": "Y. Suzuki",
+     "pid": "303031",
+     "label": "Yuito Suzuki 86'"
+    }
+   ]
+  },
+  {
+   "id": "401884707",
+   "comp": "ger.1",
+   "date": "2026-12-13T16:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "7911",
+    "name": "TSG Hoffenheim",
+    "short": "Hoffenheim",
+    "abbr": "TSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+    "score": "3",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "132",
+    "name": "Bayern Munich",
+    "short": "Bayern",
+    "abbr": "MUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "PreZero Arena",
+   "scorers": [
+    {
+     "min": "19'",
+     "kind": "pen",
+     "team": "7911",
+     "s": "h",
+     "player": "Adam Hlozek",
+     "short": "A. Hlozek",
+     "pid": "292169",
+     "label": "Adam Hlozek (sp) 19'"
+    },
+    {
+     "min": "29'",
+     "kind": "goal",
+     "team": "132",
+     "s": "a",
+     "player": "Nathaniel Brown",
+     "short": "N. Brown",
+     "pid": "120829",
+     "label": "Nathaniel Brown 29'"
+    },
+    {
+     "min": "65'",
+     "kind": "goal",
+     "team": "7911",
+     "s": "h",
+     "player": "Adam Hlozek",
+     "short": "A. Hlozek",
+     "pid": "292169",
+     "label": "Adam Hlozek 65'"
+    },
+    {
+     "min": "85'",
+     "kind": "goal",
+     "team": "7911",
+     "s": "h",
+     "player": "Fisnik Asllani",
+     "short": "F. Asllani",
+     "pid": "331057",
+     "label": "Fisnik Asllani 85'"
+    }
+   ]
+  },
+  {
+   "id": "401884702",
+   "comp": "ger.1",
+   "date": "2026-12-13T18:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+3'",
+   "home": {
+    "id": "137",
+    "name": "Werder Bremen",
+    "short": "Bremen",
+    "abbr": "SVW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "131",
+    "name": "Bayer Leverkusen",
+    "short": "Leverkusen",
+    "abbr": "B04",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+    "score": "3",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Weserstadion",
+   "scorers": [
+    {
+     "min": "26'",
+     "kind": "goal",
+     "team": "131",
+     "s": "a",
+     "player": "Christian Kofane",
+     "short": "C. Kofane",
+     "pid": "398709",
+     "label": "Christian Kofane 26'"
+    },
+    {
+     "min": "51'",
+     "kind": "goal",
+     "team": "131",
+     "s": "a",
+     "player": "Afonso Moreira",
+     "short": "A. Moreira",
+     "pid": "361258",
+     "label": "Afonso Moreira 51'"
+    },
+    {
+     "min": "88'",
+     "kind": "goal",
+     "team": "131",
+     "s": "a",
+     "player": "Malik Tillman",
+     "short": "M. Tillman",
+     "pid": "301416",
+     "label": "Malik Tillman 88'"
+    }
+   ]
+  },
+  {
+   "id": "401884700",
+   "comp": "ger.1",
+   "date": "2026-12-18T19:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+3'",
+   "home": {
+    "id": "132",
+    "name": "Bayern Munich",
+    "short": "Bayern",
+    "abbr": "MUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+    "score": "2",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "137",
+    "name": "Werder Bremen",
+    "short": "Bremen",
+    "abbr": "SVW",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Allianz Arena",
+   "scorers": [
+    {
+     "min": "13'",
+     "kind": "goal",
+     "team": "132",
+     "s": "h",
+     "player": "Luis Díaz",
+     "short": "L. Díaz",
+     "pid": "257390",
+     "label": "Luis Díaz 13'"
+    },
+    {
+     "min": "66'",
+     "kind": "goal",
+     "team": "132",
+     "s": "h",
+     "player": "Dayot Upamecano",
+     "short": "D. Upamecano",
+     "pid": "222793",
+     "label": "Dayot Upamecano 66'"
+    }
+   ]
+  },
+  {
+   "id": "401884698",
+   "comp": "ger.1",
+   "date": "2026-12-19T14:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+7'",
+   "home": {
+    "id": "131",
+    "name": "Bayer Leverkusen",
+    "short": "Leverkusen",
+    "abbr": "B04",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+    "score": "4",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "125",
+    "name": "Eintracht Frankfurt",
+    "short": "Frankfurt",
+    "abbr": "SGE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "BayArena",
+   "scorers": [
+    {
+     "min": "11'",
+     "kind": "goal",
+     "team": "131",
+     "s": "h",
+     "player": "Afonso Moreira",
+     "short": "A. Moreira",
+     "pid": "361258",
+     "label": "Afonso Moreira 11'"
+    },
+    {
+     "min": "83'",
+     "kind": "pen",
+     "team": "131",
+     "s": "h",
+     "player": "Patrik Schick",
+     "short": "P. Schick",
+     "pid": "212330",
+     "label": "Patrik Schick (sp) 83'"
+    },
+    {
+     "min": "88'",
+     "kind": "goal",
+     "team": "131",
+     "s": "h",
+     "player": "Afonso Moreira",
+     "short": "A. Moreira",
+     "pid": "361258",
+     "label": "Afonso Moreira 88'"
+    },
+    {
+     "min": "90'",
+     "kind": "goal",
+     "team": "125",
+     "s": "a",
+     "player": "Malik Pimpong",
+     "short": "M. Pimpong",
+     "pid": "418030",
+     "label": "Malik Pimpong 90'"
+    },
+    {
+     "min": "90'+2'",
+     "kind": "goal",
+     "team": "131",
+     "s": "h",
+     "player": "Nathan Tella",
+     "short": "N. Tella",
+     "pid": "263134",
+     "label": "Nathan Tella 90'+2'"
+    }
+   ]
+  },
+  {
+   "id": "401884696",
+   "comp": "ger.1",
+   "date": "2026-12-19T14:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+5'",
+   "home": {
+    "id": "3841",
+    "name": "FC Augsburg",
+    "short": "Augsburg",
+    "abbr": "FCA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+    "score": "3",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "3307",
+    "name": "SC Paderborn 07",
+    "short": "Paderborn",
+    "abbr": "SCP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+    "score": "2",
+    "winner": false,
+    "so": null
+   },
+   "venue": "WWK Arena",
+   "scorers": [
+    {
+     "min": "20'",
+     "kind": "goal",
+     "team": "3307",
+     "s": "a",
+     "player": "Steffen Tigges",
+     "short": "S. Tigges",
+     "pid": "231764",
+     "label": "Steffen Tigges 20'"
+    },
+    {
+     "min": "62'",
+     "kind": "goal",
+     "team": "3841",
+     "s": "h",
+     "player": "Michael Gregoritsch",
+     "short": "M. Gregoritsch",
+     "pid": "146804",
+     "label": "Michael Gregoritsch 62'"
+    },
+    {
+     "min": "71'",
+     "kind": "og",
+     "team": "3841",
+     "s": "h",
+     "player": "Jano Ter Horst",
+     "short": "J. Ter Horst",
+     "pid": "366370",
+     "label": "Jano Ter Horst (csc) 71'"
+    },
+    {
+     "min": "75'",
+     "kind": "goal",
+     "team": "3841",
+     "s": "h",
+     "player": "Alexis Claude-Maurice",
+     "short": "A. Claude-Maurice",
+     "pid": "228503",
+     "label": "Alexis Claude-Maurice 75'"
+    },
+    {
+     "min": "82'",
+     "kind": "goal",
+     "team": "3307",
+     "s": "a",
+     "player": "Marvin Pieringer",
+     "short": "M. Pieringer",
+     "pid": "312389",
+     "label": "Marvin Pieringer 82'"
+    }
+   ]
+  },
+  {
+   "id": "401884695",
+   "comp": "ger.1",
+   "date": "2026-12-19T14:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+3'",
+   "home": {
+    "id": "2950",
+    "name": "Mainz",
+    "short": "Mainz",
+    "abbr": "M05",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+    "score": "2",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "122",
+    "name": "FC Cologne",
+    "short": "Cologne",
+    "abbr": "KOE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+    "score": "2",
+    "winner": false,
+    "so": null
+   },
+   "venue": "MEWA ARENA",
+   "scorers": [
+    {
+     "min": "4'",
+     "kind": "goal",
+     "team": "2950",
+     "s": "h",
+     "player": "Phillip Tietz",
+     "short": "P. Tietz",
+     "pid": "234376",
+     "label": "Phillip Tietz 4'"
+    },
+    {
+     "min": "11'",
+     "kind": "goal",
+     "team": "2950",
+     "s": "h",
+     "player": "Stefan Posch",
+     "short": "S. Posch",
+     "pid": "238906",
+     "label": "Stefan Posch 11'"
+    },
+    {
+     "min": "21'",
+     "kind": "goal",
+     "team": "122",
+     "s": "a",
+     "player": "Said El Mala",
+     "short": "S. El Mala",
+     "pid": "380795",
+     "label": "Said El Mala 21'"
+    },
+    {
+     "min": "65'",
+     "kind": "goal",
+     "team": "122",
+     "s": "a",
+     "player": "Sebastian Sebulonsen",
+     "short": "S. Sebulonsen",
+     "pid": "302981",
+     "label": "Sebastian Sebulonsen 65'"
+    }
+   ]
+  },
+  {
+   "id": "401884692",
+   "comp": "ger.1",
+   "date": "2026-12-19T14:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+5'",
+   "home": {
+    "id": "10388",
+    "name": "SV Elversberg",
+    "short": "Elversberg",
+    "abbr": "ELV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "127",
+    "name": "Hamburg SV",
+    "short": "Hamburg",
+    "abbr": "HSV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "venue": "URSAPHARM-Arena an der Kaiserlinde",
+   "scorers": [
+    {
+     "min": "49'",
+     "kind": "goal",
+     "team": "127",
+     "s": "a",
+     "player": "Albert Grønbaek",
+     "short": "A. Grønbaek",
+     "pid": "297750",
+     "label": "Albert Grønbaek 49'"
+    },
+    {
+     "min": "52'",
+     "kind": "goal",
+     "team": "10388",
+     "s": "h",
+     "player": "Francis-Ikechukwu Onyeka",
+     "short": "F. Onyeka",
+     "pid": "379180",
+     "label": "Francis-Ikechukwu Onyeka 52'"
+    }
+   ]
+  },
+  {
+   "id": "401884699",
+   "comp": "ger.1",
+   "date": "2026-12-19T17:30Z",
+   "state": "in",
+   "status": "STATUS_FIRST_HALF",
+   "detail": "15'",
+   "clock": "15'",
+   "home": {
+    "id": "11420",
+    "name": "RB Leipzig",
+    "short": "RB Leipzig",
+    "abbr": "RBL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+    "score": "1",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "124",
+    "name": "Borussia Dortmund",
+    "short": "Dortmund",
+    "abbr": "DOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Red Bull Arena",
+   "scorers": [
+    {
+     "min": "10'",
+     "kind": "goal",
+     "team": "11420",
+     "s": "h",
+     "player": "Christopher Nkunku",
+     "short": "C. Nkunku",
+     "pid": "222176",
+     "label": "Christopher Nkunku 10'"
+    }
+   ]
+  },
+  {
+   "id": "401884697",
+   "comp": "ger.1",
+   "date": "2026-12-20T14:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "126",
+    "name": "SC Freiburg",
+    "short": "Freiburg",
+    "abbr": "SCF",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "134",
+    "name": "VfB Stuttgart",
+    "short": "Stuttgart",
+    "abbr": "VFB",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Europa-Park Stadion",
+   "scorers": []
+  },
+  {
+   "id": "401884694",
+   "comp": "ger.1",
+   "date": "2026-12-20T16:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "598",
+    "name": "1. FC Union Berlin",
+    "short": "Union Berlin",
+    "abbr": "FCU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "7911",
+    "name": "TSG Hoffenheim",
+    "short": "Hoffenheim",
+    "abbr": "TSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stadion An der Alten Försterei",
+   "scorers": []
+  },
+  {
+   "id": "401884693",
+   "comp": "ger.1",
+   "date": "2026-12-20T18:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "133",
+    "name": "Schalke 04",
+    "short": "Schalke",
+    "abbr": "S04",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "268",
+    "name": "Borussia Mönchengladbach",
+    "short": "Gladbach",
+    "abbr": "BMG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Veltins Arena",
+   "scorers": []
+  }
+ ],
+ "table": {
+  "season": "2026-27 German Bundesliga",
+  "groups": [
+   {
+    "name": "2026-27 German Bundesliga",
+    "rows": [
+     {
+      "rank": 1,
+      "id": "131",
+      "team": "Bayer Leverkusen",
+      "short": "Leverkusen",
+      "abbr": "B04",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+      "played": "14",
+      "win": "10",
+      "draw": "1",
+      "loss": "3",
+      "gf": "36",
+      "ga": "20",
+      "gd": "+16",
+      "pts": "31",
+      "note": "Champions League",
+      "noteColor": "#81D6AC"
+     },
+     {
+      "rank": 2,
+      "id": "124",
+      "team": "Borussia Dortmund",
+      "short": "Dortmund",
+      "abbr": "DOR",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+      "played": "13",
+      "win": "9",
+      "draw": "3",
+      "loss": "1",
+      "gf": "23",
+      "ga": "11",
+      "gd": "+12",
+      "pts": "30",
+      "note": "Champions League",
+      "noteColor": "#81D6AC"
+     },
+     {
+      "rank": 3,
+      "id": "132",
+      "team": "Bayern Munich",
+      "short": "Bayern",
+      "abbr": "MUN",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+      "played": "14",
+      "win": "8",
+      "draw": "5",
+      "loss": "1",
+      "gf": "34",
+      "ga": "13",
+      "gd": "+21",
+      "pts": "29",
+      "note": "Champions League",
+      "noteColor": "#81D6AC"
+     },
+     {
+      "rank": 4,
+      "id": "126",
+      "team": "SC Freiburg",
+      "short": "Freiburg",
+      "abbr": "SCF",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+      "played": "13",
+      "win": "8",
+      "draw": "3",
+      "loss": "2",
+      "gf": "28",
+      "ga": "14",
+      "gd": "+14",
+      "pts": "27",
+      "note": "Champions League",
+      "noteColor": "#81D6AC"
+     },
+     {
+      "rank": 5,
+      "id": "11420",
+      "team": "RB Leipzig",
+      "short": "RB Leipzig",
+      "abbr": "RBL",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+      "played": "13",
+      "win": "7",
+      "draw": "1",
+      "loss": "5",
+      "gf": "36",
+      "ga": "23",
+      "gd": "+13",
+      "pts": "22",
+      "note": "Europa League",
+      "noteColor": "#B2BFD0"
+     },
+     {
+      "rank": 6,
+      "id": "3841",
+      "team": "FC Augsburg",
+      "short": "Augsburg",
+      "abbr": "FCA",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+      "played": "14",
+      "win": "6",
+      "draw": "3",
+      "loss": "5",
+      "gf": "34",
+      "ga": "27",
+      "gd": "+7",
+      "pts": "21",
+      "note": "Europa League",
+      "noteColor": "#B2BFD0"
+     },
+     {
+      "rank": 7,
+      "id": "10388",
+      "team": "SV Elversberg",
+      "short": "Elversberg",
+      "abbr": "ELV",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+      "played": "14",
+      "win": "6",
+      "draw": "2",
+      "loss": "6",
+      "gf": "27",
+      "ga": "28",
+      "gd": "-1",
+      "pts": "20",
+      "note": "Conference League qualifying",
+      "noteColor": "#B2BFD0"
+     },
+     {
+      "rank": 8,
+      "id": "125",
+      "team": "Eintracht Frankfurt",
+      "short": "Frankfurt",
+      "abbr": "SGE",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+      "played": "14",
+      "win": "5",
+      "draw": "5",
+      "loss": "4",
+      "gf": "23",
+      "ga": "29",
+      "gd": "-6",
+      "pts": "20",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 9,
+      "id": "137",
+      "team": "Werder Bremen",
+      "short": "Bremen",
+      "abbr": "SVW",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+      "played": "14",
+      "win": "5",
+      "draw": "4",
+      "loss": "5",
+      "gf": "25",
+      "ga": "25",
+      "gd": "0",
+      "pts": "19",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 10,
+      "id": "122",
+      "team": "FC Cologne",
+      "short": "Cologne",
+      "abbr": "KOE",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+      "played": "14",
+      "win": "4",
+      "draw": "5",
+      "loss": "5",
+      "gf": "22",
+      "ga": "20",
+      "gd": "+2",
+      "pts": "17",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 11,
+      "id": "134",
+      "team": "VfB Stuttgart",
+      "short": "Stuttgart",
+      "abbr": "VFB",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+      "played": "13",
+      "win": "5",
+      "draw": "2",
+      "loss": "6",
+      "gf": "21",
+      "ga": "23",
+      "gd": "-2",
+      "pts": "17",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 12,
+      "id": "2950",
+      "team": "Mainz",
+      "short": "Mainz",
+      "abbr": "M05",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+      "played": "14",
+      "win": "5",
+      "draw": "2",
+      "loss": "7",
+      "gf": "27",
+      "ga": "30",
+      "gd": "-3",
+      "pts": "17",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 13,
+      "id": "127",
+      "team": "Hamburg SV",
+      "short": "Hamburg",
+      "abbr": "HSV",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+      "played": "14",
+      "win": "5",
+      "draw": "2",
+      "loss": "7",
+      "gf": "14",
+      "ga": "29",
+      "gd": "-15",
+      "pts": "17",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 14,
+      "id": "7911",
+      "team": "TSG Hoffenheim",
+      "short": "Hoffenheim",
+      "abbr": "TSG",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+      "played": "13",
+      "win": "5",
+      "draw": "1",
+      "loss": "7",
+      "gf": "20",
+      "ga": "24",
+      "gd": "-4",
+      "pts": "16",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 15,
+      "id": "3307",
+      "team": "SC Paderborn 07",
+      "short": "Paderborn",
+      "abbr": "SCP",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+      "played": "14",
+      "win": "3",
+      "draw": "4",
+      "loss": "7",
+      "gf": "19",
+      "ga": "24",
+      "gd": "-5",
+      "pts": "13",
+      "note": null,
+      "noteColor": null
+     },
+     {
+      "rank": 16,
+      "id": "133",
+      "team": "Schalke 04",
+      "short": "Schalke",
+      "abbr": "S04",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+      "played": "13",
+      "win": "2",
+      "draw": "4",
+      "loss": "7",
+      "gf": "9",
+      "ga": "21",
+      "gd": "-12",
+      "pts": "10",
+      "note": "Relegation playoff",
+      "noteColor": "#FEB4B5"
+     },
+     {
+      "rank": 17,
+      "id": "598",
+      "team": "1. FC Union Berlin",
+      "short": "Union Berlin",
+      "abbr": "FCU",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+      "played": "13",
+      "win": "1",
+      "draw": "4",
+      "loss": "8",
+      "gf": "11",
+      "ga": "32",
+      "gd": "-21",
+      "pts": "7",
+      "note": "Relegation",
+      "noteColor": "#FF7F84"
+     },
+     {
+      "rank": 18,
+      "id": "268",
+      "team": "Borussia Mönchengladbach",
+      "short": "Gladbach",
+      "abbr": "BMG",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+      "played": "13",
+      "win": "1",
+      "draw": "3",
+      "loss": "9",
+      "gf": "18",
+      "ga": "34",
+      "gd": "-16",
+      "pts": "6",
+      "note": "Relegation",
+      "noteColor": "#FF7F84"
+     }
+    ]
+   }
+  ]
+ }
+}

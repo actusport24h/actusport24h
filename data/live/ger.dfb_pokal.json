@@ -1,0 +1,9 @@
+{
+ "id": "ger.dfb_pokal",
+ "name": "Coupe d'Allemagne",
+ "short": "DFB-Pokal",
+ "standings": false,
+ "secondary": true,
+ "matches": [],
+ "table": null
+}

@@ -1,0 +1,114 @@
+{
+ "id": "ita.coppa_italia",
+ "name": "Coupe d'Italie",
+ "short": "Coppa",
+ "standings": false,
+ "secondary": true,
+ "matches": [
+  {
+   "id": "401912258",
+   "comp": "ita.coppa_italia",
+   "date": "2026-12-15T20:00Z",
+   "state": "post",
+   "status": "STATUS_FINAL_PEN",
+   "detail": "FT-Pens",
+   "clock": "94'",
+   "home": {
+    "id": "107",
+    "name": "Bologna",
+    "short": "Bologna",
+    "abbr": "BOL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+    "score": "1",
+    "winner": true,
+    "so": 2
+   },
+   "away": {
+    "id": "2923",
+    "name": "Palermo",
+    "short": "Palermo",
+    "abbr": "PAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
+    "score": "1",
+    "winner": false,
+    "so": 1
+   },
+   "venue": "Renato Dall'Ara",
+   "scorers": [
+    {
+     "min": "35'",
+     "kind": "goal",
+     "team": "107",
+     "s": "h",
+     "player": "Samuel Mbangula",
+     "short": "S. Mbangula",
+     "pid": "355997",
+     "label": "Samuel Mbangula 35'"
+    },
+    {
+     "min": "62'",
+     "kind": "goal",
+     "team": "2923",
+     "s": "a",
+     "player": "Alessandro Gabrielloni",
+     "short": "A. Gabrielloni",
+     "pid": "323143",
+     "label": "Alessandro Gabrielloni 62'"
+    }
+   ]
+  },
+  {
+   "id": "401912251",
+   "comp": "ita.coppa_italia",
+   "date": "2026-12-16T20:00Z",
+   "state": "post",
+   "status": "STATUS_FINAL_PEN",
+   "detail": "FT-Pens",
+   "clock": "99'",
+   "home": {
+    "id": "114",
+    "name": "Napoli",
+    "short": "Napoli",
+    "abbr": "NAP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+    "score": "1",
+    "winner": false,
+    "so": 4
+   },
+   "away": {
+    "id": "109",
+    "name": "Fiorentina",
+    "short": "Fiorentina",
+    "abbr": "FIO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+    "score": "1",
+    "winner": true,
+    "so": 5
+   },
+   "venue": "Stadio Diego Armando Maradona",
+   "scorers": [
+    {
+     "min": "24'",
+     "kind": "goal",
+     "team": "109",
+     "s": "a",
+     "player": "Alieu Njie",
+     "short": "A. Njie",
+     "pid": "367743",
+     "label": "Alieu Njie 24'"
+    },
+    {
+     "min": "72'",
+     "kind": "goal",
+     "team": "114",
+     "s": "h",
+     "player": "Costantino Favasuli",
+     "short": "C. Favasuli",
+     "pid": "346622",
+     "label": "Costantino Favasuli 72'"
+    }
+   ]
+  }
+ ],
+ "table": null
+}
