@@ -1,0 +1,216 @@
+{
+ "id": "eng.league_cup",
+ "name": "Coupe de la Ligue anglaise",
+ "short": "Carabao Cup",
+ "standings": false,
+ "secondary": true,
+ "matches": [
+  {
+   "id": "401932163",
+   "comp": "eng.league_cup",
+   "date": "2026-12-16T19:30Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "384",
+    "name": "Crystal Palace",
+    "short": "C Palace",
+    "abbr": "CRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "score": "1",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "366",
+    "name": "Sunderland",
+    "short": "Sunderland",
+    "abbr": "SUN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Selhurst Park",
+   "scorers": [
+    {
+     "min": "42'",
+     "kind": "goal",
+     "team": "384",
+     "s": "h",
+     "player": "Quinten Timber",
+     "short": "Q. Timber",
+     "pid": "282230",
+     "label": "Quinten Timber 42'"
+    }
+   ]
+  },
+  {
+   "id": "401932187",
+   "comp": "eng.league_cup",
+   "date": "2026-12-16T20:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+4'",
+   "home": {
+    "id": "364",
+    "name": "Liverpool",
+    "short": "Liverpool",
+    "abbr": "LIV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "score": "4",
+    "winner": true,
+    "so": null
+   },
+   "away": {
+    "id": "349",
+    "name": "AFC Bournemouth",
+    "short": "Bournemouth",
+    "abbr": "BOU",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "score": "2",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Anfield",
+   "scorers": [
+    {
+     "min": "36'",
+     "kind": "goal",
+     "team": "364",
+     "s": "h",
+     "player": "James McConnell",
+     "short": "J. McConnell",
+     "pid": "326230",
+     "label": "James McConnell 36'"
+    },
+    {
+     "min": "40'",
+     "kind": "goal",
+     "team": "364",
+     "s": "h",
+     "player": "Víctor Muñoz",
+     "short": "V. Muñoz",
+     "pid": "397545",
+     "label": "Víctor Muñoz 40'"
+    },
+    {
+     "min": "50'",
+     "kind": "goal",
+     "team": "364",
+     "s": "h",
+     "player": "Víctor Muñoz",
+     "short": "V. Muñoz",
+     "pid": "397545",
+     "label": "Víctor Muñoz 50'"
+    },
+    {
+     "min": "58'",
+     "kind": "goal",
+     "team": "364",
+     "s": "h",
+     "player": "Trey Nyoni",
+     "short": "T. Nyoni",
+     "pid": "356075",
+     "label": "Trey Nyoni 58'"
+    },
+    {
+     "min": "62'",
+     "kind": "goal",
+     "team": "349",
+     "s": "a",
+     "player": "Bafodé Diakité",
+     "short": "B. Diakité",
+     "pid": "282675",
+     "label": "Bafodé Diakité 62'"
+    },
+    {
+     "min": "73'",
+     "kind": "goal",
+     "team": "349",
+     "s": "a",
+     "player": "Amine Adli",
+     "short": "A. Adli",
+     "pid": "291613",
+     "label": "Amine Adli 73'"
+    }
+   ]
+  },
+  {
+   "id": "401932186",
+   "comp": "eng.league_cup",
+   "date": "2026-12-17T20:00Z",
+   "state": "post",
+   "status": "STATUS_FULL_TIME",
+   "detail": "FT",
+   "clock": "90'+3'",
+   "home": {
+    "id": "3891",
+    "name": "Fleetwood Town",
+    "short": "Fleetwood Town",
+    "abbr": "FLE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "368",
+    "name": "Everton",
+    "short": "Everton",
+    "abbr": "EVE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "score": "4",
+    "winner": true,
+    "so": null
+   },
+   "venue": "Highbury Stadium",
+   "scorers": [
+    {
+     "min": "26'",
+     "kind": "goal",
+     "team": "368",
+     "s": "a",
+     "player": "James Tarkowski",
+     "short": "J. Tarkowski",
+     "pid": "155226",
+     "label": "James Tarkowski 26'"
+    },
+    {
+     "min": "49'",
+     "kind": "goal",
+     "team": "368",
+     "s": "a",
+     "player": "Thierno Barry",
+     "short": "T. Barry",
+     "pid": "301166",
+     "label": "Thierno Barry 49'"
+    },
+    {
+     "min": "55'",
+     "kind": "goal",
+     "team": "368",
+     "s": "a",
+     "player": "Thierno Barry",
+     "short": "T. Barry",
+     "pid": "301166",
+     "label": "Thierno Barry 55'"
+    },
+    {
+     "min": "90'",
+     "kind": "goal",
+     "team": "368",
+     "s": "a",
+     "player": "Tyrique George",
+     "short": "T. George",
+     "pid": "368864",
+     "label": "Tyrique George 90'"
+    }
+   ]
+  }
+ ],
+ "table": null
+}
