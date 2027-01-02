@@ -1268,17 +1268,17 @@
    "id": "401878728",
    "comp": "eng.1",
    "date": "2027-01-02T12:30Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "Scheduled",
-   "clock": "0'",
+   "state": "in",
+   "status": "STATUS_FIRST_HALF",
+   "detail": "32'",
+   "clock": "32'",
    "home": {
     "id": "331",
     "name": "Brighton & Hove Albion",
     "short": "Brighton",
     "abbr": "BHA",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-    "score": "0",
+    "score": "1",
     "winner": false,
     "so": null
    },
@@ -1293,7 +1293,18 @@
     "so": null
    },
    "venue": "American Express Stadium",
-   "scorers": []
+   "scorers": [
+    {
+     "min": "9'",
+     "kind": "goal",
+     "team": "331",
+     "s": "h",
+     "player": "Maxim De Cuyper",
+     "short": "M. De Cuyper",
+     "pid": "301327",
+     "label": "Maxim De Cuyper 9'"
+    }
+   ]
   },
   {
    "id": "401879185",

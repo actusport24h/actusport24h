@@ -9,16 +9,16 @@
    "comp": "ita.1",
    "date": "2027-01-02T11:30Z",
    "state": "in",
-   "status": "STATUS_HALFTIME",
-   "detail": "HT",
-   "clock": "45'+2'",
+   "status": "STATUS_IN_PROGRESS",
+   "detail": "72'",
+   "clock": "72'",
    "home": {
     "id": "2925",
     "name": "Cagliari",
     "short": "Cagliari",
     "abbr": "CAG",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-    "score": "1",
+    "score": "2",
     "winner": false,
     "so": null
    },
@@ -53,6 +53,16 @@
      "short": "A. Sugamele",
      "pid": "387844",
      "label": "Alessandro Sugamele 28'"
+    },
+    {
+     "min": "47'",
+     "kind": "goal",
+     "team": "2925",
+     "s": "h",
+     "player": "Alessandro Sugamele",
+     "short": "A. Sugamele",
+     "pid": "387844",
+     "label": "Alessandro Sugamele 47'"
     }
    ]
   },
