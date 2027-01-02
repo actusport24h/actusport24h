@@ -5,8 +5,16 @@
     <link>https://actusport24h.fr/</link>
     <description>L'actu foot en continu : OM, PSG, Bleus, mercato, Ligue 1 et Europe.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:06:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:45:18 GMT</lastBuildDate>
     <atom:link href="https://actusport24h.fr/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Officiel : Real Madrid, Trent Alexander-Arnold touché au muscle soléaire gauche</title>
+      <link>https://actusport24h.fr/article/real-madrid-trent-alexander-arnold-touche-au-muscle-soleaire-gauche/</link>
+      <guid isPermaLink="true">https://actusport24h.fr/article/real-madrid-trent-alexander-arnold-touche-au-muscle-soleaire-gauche/</guid>
+      <pubDate>Sat, 02 Jan 2027 12:45:18 GMT</pubDate>
+      <description><![CDATA[Le Real Madrid a annoncé ce samedi 2 janvier la blessure de Trent Alexander-Arnold. José Mourinho estime qu'il faudra environ trois semaines à l'Anglais pour retrouver la compétition normalement.]]></description>
+      <enclosure url="https://actusport24h.fr/img/posts/real-madrid-trent-alexander-arnold-touche-au-muscle-soleaire-92cd5332b2.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Premier League : Ipswich nomme Rafael Benítez entraîneur jusqu&apos;en 2029</title>
       <link>https://actusport24h.fr/article/premier-league-ipswich-nomme-rafael-benitez-entraineur-jusqu-en-2029/</link>
@@ -398,14 +406,6 @@
       <pubDate>Sun, 27 Dec 2026 14:08:41 GMT</pubDate>
       <description><![CDATA[Après le Boxing Day, trois clubs se tiennent en quatre points en tête de la Premier League. Leader avec 37 points, Arsenal joue gros ce dimanche soir à Crystal Palace, pendant que Manchester City et un étonnant Brighton mettent la pression.]]></description>
       <enclosure url="https://actusport24h.fr/img/posts/premier-league-meilleure-attaque-et-meilleure-defense-bright-3e525f1231.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Top 14 (13e journée) : Pau leader face à Clermont, Toulouse-Toulon en clôture, le programme complet de ce dimanche</title>
-      <link>https://actusport24h.fr/article/top-14-13e-journee-pau-leader-face-a-clermont-toulouse-toulon-en-clotu/</link>
-      <guid isPermaLink="true">https://actusport24h.fr/article/top-14-13e-journee-pau-leader-face-a-clermont-toulouse-toulon-en-clotu/</guid>
-      <pubDate>Sun, 27 Dec 2026 14:03:41 GMT</pubDate>
-      <description><![CDATA[Toute la 13e journée du Top 14 se dispute ce dimanche 27 décembre. Le leader palois a ouvert le bal contre Clermont à 14h, avant un multiplex à 16h, le derby francilien Racing 92-Stade Français à 18h05 et l'affiche Stade Toulousain-RC Toulon à 21h05.]]></description>
-      <enclosure url="https://actusport24h.fr/img/posts/top-14-13e-journee-pau-leader-face-a-clermont-toulouse-toulo-025ecac4c5.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
