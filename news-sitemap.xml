@@ -132,15 +132,4 @@
       <news:title>Espanyol-Barça : le derby de Barcelone ouvre 2027, un Barça intraitable face à des Pericos en confiance</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://actusport24h.fr/article/brest-om-mercato-rotation-ambitions-ce-qu-il-faut-retenir-de-la-confer/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>ActuSport24h</news:name>
-        <news:language>fr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:21:13.980Z</news:publication_date>
-      <news:title>Brest-OM : mercato, rotation, ambitions… ce qu&apos;il faut retenir de la conférence de Bruno Genesio</news:title>
-    </news:news>
-  </url>
 </urlset>
