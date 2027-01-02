@@ -1,0 +1,258 @@
+{
+ "id": "esp.copa_del_rey",
+ "name": "Coupe du Roi",
+ "short": "Copa",
+ "standings": false,
+ "secondary": true,
+ "matches": [
+  {
+   "id": "401945503",
+   "comp": "esp.copa_del_rey",
+   "date": "2027-01-05T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "9028",
+    "name": "Rayo Majadahonda",
+    "short": "Rayo Majadahonda",
+    "abbr": "MAJ",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9028.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "1068",
+    "name": "Atlético Madrid",
+    "short": "Atlético",
+    "abbr": "ATM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Cerro del Espino",
+   "scorers": []
+  },
+  {
+   "id": "401945483",
+   "comp": "esp.copa_del_rey",
+   "date": "2027-01-06T15:30Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "9449",
+    "name": "Antequera CF",
+    "short": "Antequera CF",
+    "abbr": "ANT",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "89",
+    "name": "Real Sociedad",
+    "short": "Real Sociedad",
+    "abbr": "RSO",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Estadio El Maulí",
+   "scorers": []
+  },
+  {
+   "id": "401945484",
+   "comp": "esp.copa_del_rey",
+   "date": "2027-01-06T17:45Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "93",
+    "name": "Athletic Club",
+    "short": "Athletic",
+    "abbr": "ATH",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "90",
+    "name": "Deportivo",
+    "short": "Deportivo",
+    "abbr": "DEP",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "San Mamés",
+   "scorers": []
+  },
+  {
+   "id": "401945482",
+   "comp": "esp.copa_del_rey",
+   "date": "2027-01-06T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "21290",
+    "name": "CE Europa",
+    "short": "Europa",
+    "abbr": "CEE",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "86",
+    "name": "Real Madrid",
+    "short": "Real Madrid",
+    "abbr": "RMA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Camp Municipal de Futbol Nou Sardenya",
+   "scorers": []
+  },
+  {
+   "id": "401945485",
+   "comp": "esp.copa_del_rey",
+   "date": "2027-01-07T18:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "4438",
+    "name": "Castellón",
+    "short": "Castellón",
+    "abbr": "CAS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "244",
+    "name": "Real Betis",
+    "short": "Betis",
+    "abbr": "BET",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Nou Estadi Castalia",
+   "scorers": []
+  },
+  {
+   "id": "401945486",
+   "comp": "esp.copa_del_rey",
+   "date": "2027-01-07T19:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "245",
+    "name": "Tenerife",
+    "short": "Tenerife",
+    "abbr": "TEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "243",
+    "name": "Sevilla",
+    "short": "Sevilla",
+    "abbr": "SEV",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Estadio Heliodoro Rodríguez López",
+   "scorers": []
+  },
+  {
+   "id": "401945504",
+   "comp": "esp.copa_del_rey",
+   "date": "2027-01-07T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "3788",
+    "name": "Sporting Gijón",
+    "short": "Gijón",
+    "abbr": "RSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "83",
+    "name": "Barcelona",
+    "short": "Barcelona",
+    "abbr": "BAR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Estadio El Molinón-Enrique Castro \"Quini\"",
+   "scorers": []
+  },
+  {
+   "id": "401945505",
+   "comp": "esp.copa_del_rey",
+   "date": "2027-01-07T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "94",
+    "name": "Valencia",
+    "short": "Valencia",
+    "abbr": "VAL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "96",
+    "name": "Alavés",
+    "short": "Alavés",
+    "abbr": "ALA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Mestalla Stadium",
+   "scorers": []
+  }
+ ],
+ "table": null
+}

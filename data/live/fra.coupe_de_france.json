@@ -1,0 +1,506 @@
+{
+ "id": "fra.coupe_de_france",
+ "name": "Coupe de France",
+ "short": "CdF",
+ "standings": false,
+ "secondary": true,
+ "matches": [
+  {
+   "id": "401947475",
+   "comp": "fra.coupe_de_france",
+   "date": "2027-01-08T19:45Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "7730",
+    "name": "Nimes",
+    "short": "Nimes",
+    "abbr": "NIM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7730.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "274",
+    "name": "Montpellier",
+    "short": "Montpellier",
+    "abbr": "MON",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/274.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade des Antonins",
+   "scorers": []
+  },
+  {
+   "id": "401947461",
+   "comp": "fra.coupe_de_france",
+   "date": "2027-01-08T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "17623",
+    "name": "US Marseille Endoume",
+    "short": "US Marseille",
+    "abbr": "USM",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "167",
+    "name": "Lyon",
+    "short": "Lyon",
+    "abbr": "LYON",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Francis-Turcan",
+   "scorers": []
+  },
+  {
+   "id": "401947455",
+   "comp": "fra.coupe_de_france",
+   "date": "2027-01-09T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "17621",
+    "name": "Anglet Genets",
+    "short": "Anglet Genets",
+    "abbr": "ANG",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "18066",
+    "name": "Annecy",
+    "short": "Annecy",
+    "abbr": "ANN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18066.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": null,
+   "scorers": []
+  },
+  {
+   "id": "401947460",
+   "comp": "fra.coupe_de_france",
+   "date": "2027-01-09T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "3171",
+    "name": "Clermont Foot",
+    "short": "Clermont Foot",
+    "abbr": "CLE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3171.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "2697",
+    "name": "Le Mans",
+    "short": "Le Mans",
+    "abbr": "MNS",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Gabriel-Montpied",
+   "scorers": []
+  },
+  {
+   "id": "401947453",
+   "comp": "fra.coupe_de_france",
+   "date": "2027-01-09T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "180",
+    "name": "Strasbourg",
+    "short": "Strasbourg",
+    "abbr": "STR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "3236",
+    "name": "Le Havre AC",
+    "short": "Le Havre AC",
+    "abbr": "HAC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade de la Meinau",
+   "scorers": []
+  },
+  {
+   "id": "401947471",
+   "comp": "fra.coupe_de_france",
+   "date": "2027-01-09T17:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "6997",
+    "name": "Brest",
+    "short": "Brest",
+    "abbr": "BRE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "169",
+    "name": "Stade Rennais",
+    "short": "Rennes",
+    "abbr": "REN",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Francis-Le Blé",
+   "scorers": []
+  },
+  {
+   "id": "401947454",
+   "comp": "fra.coupe_de_france",
+   "date": "2027-01-09T17:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "175",
+    "name": "Lens",
+    "short": "Lens",
+    "abbr": "RCL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "172",
+    "name": "AJ Auxerre",
+    "short": "Auxerre",
+    "abbr": "AUX",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Bollaert-Delelis",
+   "scorers": []
+  },
+  {
+   "id": "401947457",
+   "comp": "fra.coupe_de_france",
+   "date": "2027-01-09T17:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "166",
+    "name": "Lille",
+    "short": "Lille",
+    "abbr": "LILL",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "170",
+    "name": "Troyes",
+    "short": "Troyes",
+    "abbr": "TRY",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Decathlon Arena - Stade Pierre-Mauroy",
+   "scorers": []
+  },
+  {
+   "id": "401947458",
+   "comp": "fra.coupe_de_france",
+   "date": "2027-01-09T17:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "18064",
+    "name": "Racing Besancon",
+    "short": "Racing Besan",
+    "abbr": "BES",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "178",
+    "name": "Saint-Étienne",
+    "short": "St. Étienne",
+    "abbr": "ASSE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/178.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Leo Lagrange",
+   "scorers": []
+  },
+  {
+   "id": "401947459",
+   "comp": "fra.coupe_de_france",
+   "date": "2027-01-09T17:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "3243",
+    "name": "Stade de Reims",
+    "short": "Reims",
+    "abbr": "REIM",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3243.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "10675",
+    "name": "Versailles 78",
+    "short": "Versailles",
+    "abbr": "VER",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10675.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Auguste Delaune",
+   "scorers": []
+  },
+  {
+   "id": "401947452",
+   "comp": "fra.coupe_de_france",
+   "date": "2027-01-09T20:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "7718",
+    "name": "Concarneau",
+    "short": "Concarneau",
+    "abbr": "CON",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7718.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "160",
+    "name": "Paris Saint-Germain",
+    "short": "PSG",
+    "abbr": "PSG",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Municipal de Roudourou",
+   "scorers": []
+  },
+  {
+   "id": "401947473",
+   "comp": "fra.coupe_de_france",
+   "date": "2027-01-10T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "7733",
+    "name": "Bayonne",
+    "short": "Bayonne",
+    "abbr": "BAY",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "2502",
+    "name": "Nice",
+    "short": "Nice",
+    "abbr": "NICE",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Didier-Deschamps",
+   "scorers": []
+  },
+  {
+   "id": "401947476",
+   "comp": "fra.coupe_de_france",
+   "date": "2027-01-10T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "11880",
+    "name": "FC Chambly",
+    "short": "FC Chambly",
+    "abbr": "CHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11880.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "174",
+    "name": "AS Monaco",
+    "short": "Monaco",
+    "abbr": "MON",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Walter Luzi",
+   "scorers": []
+  },
+  {
+   "id": "401947474",
+   "comp": "fra.coupe_de_france",
+   "date": "2027-01-10T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "273",
+    "name": "Lorient",
+    "short": "Lorient",
+    "abbr": "LOR",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "134085",
+    "name": "Les Ulis",
+    "short": "Les Ulis",
+    "abbr": "ULS",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade du Moustoir - Yves Allainmat",
+   "scorers": []
+  },
+  {
+   "id": "401947456",
+   "comp": "fra.coupe_de_france",
+   "date": "2027-01-10T14:00Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "19386",
+    "name": "Saint-Pryvé Saint Hilaire",
+    "short": "Saint-PH",
+    "abbr": "SPS",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "272",
+    "name": "Sochaux",
+    "short": "Sochaux",
+    "abbr": "SOC",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/272.png",
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade du Grand Clos",
+   "scorers": []
+  },
+  {
+   "id": "401947472",
+   "comp": "fra.coupe_de_france",
+   "date": "2027-01-10T20:10Z",
+   "state": "pre",
+   "status": "STATUS_SCHEDULED",
+   "detail": "Scheduled",
+   "clock": "0'",
+   "home": {
+    "id": "21303",
+    "name": "ES Thaon",
+    "short": "Thaon",
+    "abbr": "EST",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "away": {
+    "id": "176",
+    "name": "Marseille",
+    "short": "Marseille",
+    "abbr": "OLM",
+    "logo": null,
+    "score": "0",
+    "winner": false,
+    "so": null
+   },
+   "venue": "Stade Robert Sayer",
+   "scorers": []
+  }
+ ],
+ "table": null
+}
