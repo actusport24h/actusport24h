@@ -71,16 +71,16 @@
    "comp": "ita.1",
    "date": "2027-01-02T14:00Z",
    "state": "in",
-   "status": "STATUS_FIRST_HALF",
-   "detail": "44'",
-   "clock": "44'",
+   "status": "STATUS_SECOND_HALF",
+   "detail": "63'",
+   "clock": "63'",
    "home": {
     "id": "109",
     "name": "Fiorentina",
     "short": "Fiorentina",
     "abbr": "FIO",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-    "score": "2",
+    "score": "4",
     "winner": false,
     "so": null
    },
@@ -125,6 +125,26 @@
      "short": "D. Frattesi",
      "pid": "250850",
      "label": "Davide Frattesi 24'"
+    },
+    {
+     "min": "49'",
+     "kind": "goal",
+     "team": "109",
+     "s": "h",
+     "player": "Mateo Pellegrino",
+     "short": "M. Pellegrino",
+     "pid": "312757",
+     "label": "Mateo Pellegrino 49'"
+    },
+    {
+     "min": "53'",
+     "kind": "goal",
+     "team": "109",
+     "s": "h",
+     "player": "Mateo Pellegrino",
+     "short": "M. Pellegrino",
+     "pid": "312757",
+     "label": "Mateo Pellegrino 53'"
     }
    ]
   },
@@ -133,9 +153,9 @@
    "comp": "ita.1",
    "date": "2027-01-02T14:00Z",
    "state": "in",
-   "status": "STATUS_FIRST_HALF",
-   "detail": "44'",
-   "clock": "44'",
+   "status": "STATUS_SECOND_HALF",
+   "detail": "64'",
+   "clock": "64'",
    "home": {
     "id": "239",
     "name": "Torino",
