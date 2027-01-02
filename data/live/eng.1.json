@@ -1269,16 +1269,16 @@
    "comp": "eng.1",
    "date": "2027-01-02T12:30Z",
    "state": "in",
-   "status": "STATUS_FIRST_HALF",
-   "detail": "32'",
-   "clock": "32'",
+   "status": "STATUS_SECOND_HALF",
+   "detail": "61'",
+   "clock": "61'",
    "home": {
     "id": "331",
     "name": "Brighton & Hove Albion",
     "short": "Brighton",
     "abbr": "BHA",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-    "score": "1",
+    "score": "2",
     "winner": false,
     "so": null
    },
@@ -1288,7 +1288,7 @@
     "short": "Man Utd",
     "abbr": "MAN",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-    "score": "0",
+    "score": "2",
     "winner": false,
     "so": null
    },
@@ -1303,6 +1303,36 @@
      "short": "M. De Cuyper",
      "pid": "301327",
      "label": "Maxim De Cuyper 9'"
+    },
+    {
+     "min": "47'",
+     "kind": "og",
+     "team": "360",
+     "s": "a",
+     "player": "Pascal Struijk",
+     "short": "P. Struijk",
+     "pid": "246771",
+     "label": "Pascal Struijk (csc) 47'"
+    },
+    {
+     "min": "49'",
+     "kind": "goal",
+     "team": "331",
+     "s": "h",
+     "player": "Jack Hinshelwood",
+     "short": "J. Hinshelwood",
+     "pid": "328011",
+     "label": "Jack Hinshelwood 49'"
+    },
+    {
+     "min": "51'",
+     "kind": "goal",
+     "team": "360",
+     "s": "a",
+     "player": "Bryan Mbeumo",
+     "short": "B. Mbeumo",
+     "pid": "271170",
+     "label": "Bryan Mbeumo 51'"
     }
    ]
   },
