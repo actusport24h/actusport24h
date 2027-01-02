@@ -9,9 +9,9 @@
    "comp": "esp.1",
    "date": "2027-01-02T13:00Z",
    "state": "in",
-   "status": "STATUS_HALFTIME",
-   "detail": "HT",
-   "clock": "45'+3'",
+   "status": "STATUS_SECOND_HALF",
+   "detail": "86'",
+   "clock": "86'",
    "home": {
     "id": "101",
     "name": "Rayo Vallecano",
@@ -28,7 +28,7 @@
     "short": "Atlético",
     "abbr": "ATM",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-    "score": "1",
+    "score": "2",
     "winner": false,
     "so": null
    },
@@ -53,6 +53,16 @@
      "short": "Á. García",
      "pid": "125200",
      "label": "Álvaro García 45'"
+    },
+    {
+     "min": "68'",
+     "kind": "goal",
+     "team": "1068",
+     "s": "a",
+     "player": "Giuliano Simeone",
+     "short": "G. Simeone",
+     "pid": "323838",
+     "label": "Giuliano Simeone 68'"
     }
    ]
   },
@@ -327,7 +337,7 @@
     "name": "Alavés",
     "short": "Alavés",
     "abbr": "ALA",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+    "logo": null,
     "score": "0",
     "winner": false,
     "so": null
